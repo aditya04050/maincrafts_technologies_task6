@@ -1,0 +1,16 @@
+﻿Customer_ID,Customer_Name,Segment,Region
+C1,Alice Smith,Consumer,North
+C2,Bob Jones,Corporate,South
+C3,Charlie Brown,Home Office,East
+C4,Diana Prince,Consumer,West
+C5,Evan Davis,Corporate,North
+C6,Fiona Gallagher,Home Office,South
+C7,George Harris,Consumer,East
+C8,Hannah Martin,Corporate,West
+C9,Ian Clark,Consumer,North
+C10,Julia Adams,Home Office,West
+C11,Kevin White,Consumer,South
+C12,Laura Hall,Corporate,East
+C13,Mike Allen,Consumer,West
+C14,Nina Scott,Home Office,North
+C15,Oscar King,Corporate,East

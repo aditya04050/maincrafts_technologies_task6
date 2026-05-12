@@ -1,0 +1,16 @@
+Customer_ID,CustomerName,Region,Segment,TotalOrders,TotalRevenue,TotalProfit,ProfitMarginPct,RevenueRank
+C7,George Harris,East,Consumer,91,89447.0,15746.24,17.6,1
+C5,Evan Davis,North,Corporate,86,88613.0,17584.63,19.84,2
+C2,Bob Jones,South,Corporate,90,87363.0,17147.81,19.63,3
+C11,Kevin White,South,Consumer,79,84255.0,16797.66,19.94,4
+C3,Charlie Brown,East,Home Office,75,83767.0,15287.73,18.25,5
+C10,Julia Adams,West,Home Office,78,82950.0,14919.5,17.99,6
+C6,Fiona Gallagher,South,Home Office,88,80360.0,16197.44,20.16,7
+C9,Ian Clark,North,Consumer,82,80251.0,14518.0,18.09,8
+C4,Diana Prince,West,Consumer,78,79446.0,14704.99,18.51,9
+C1,Alice Smith,North,Consumer,77,78402.0,13189.36,16.82,10
+C12,Laura Hall,East,Corporate,71,77883.0,15482.39,19.88,11
+C8,Hannah Martin,West,Corporate,74,74039.0,16054.41,21.68,12
+C15,Oscar King,East,Corporate,77,72916.0,14798.66,20.3,13
+C13,Mike Allen,West,Consumer,78,71458.0,13320.03,18.64,14
+C14,Nina Scott,North,Home Office,76,69093.0,13229.83,19.15,15

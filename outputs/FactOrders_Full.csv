@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,CustomerName,Region,Segment,Product_Name,Category,Sales,Profit,ProfitMarginPct,Year,YearMonth
+ORD847,2020-01-02 00:00:00,George Harris,East,Consumer,Tablet,Technology,944,75.52,8.0,2020,2020-01
+ORD1055,2020-01-04 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1711,239.54,14.0,2020,2020-01
+ORD1094,2020-01-04 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1582,332.22,21.0,2020,2020-01
+ORD350,2020-01-05 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,1243,310.75,25.0,2020,2020-01
+ORD123,2020-01-06 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,362,79.64,22.0,2020,2020-01
+ORD353,2020-01-06 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,1421,284.2,20.0,2020,2020-01
+ORD363,2020-01-06 00:00:00,Laura Hall,East,Corporate,Tablet,Technology,1403,238.51,17.0,2020,2020-01
+ORD893,2020-01-08 00:00:00,Bob Jones,South,Corporate,Standing Desk,Furniture,251,77.81,31.0,2020,2020-01
+ORD141,2020-01-09 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,128,32.0,25.0,2020,2020-01
+ORD786,2020-01-09 00:00:00,Nina Scott,North,Home Office,Binders,Office Supplies,812,121.8,15.0,2020,2020-01
+ORD59,2020-01-13 00:00:00,Kevin White,South,Consumer,Laptop,Technology,1141,387.94,34.0,2020,2020-01
+ORD877,2020-01-13 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1419,283.8,20.0,2020,2020-01
+ORD896,2020-01-14 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,1223,415.82,34.0,2020,2020-01
+ORD220,2020-01-15 00:00:00,Alice Smith,North,Consumer,Tablet,Technology,1968,255.84,13.0,2020,2020-01
+ORD515,2020-01-16 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,493,64.09,13.0,2020,2020-01
+ORD857,2020-01-16 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,281,56.2,20.0,2020,2020-01
+ORD1166,2020-01-19 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,432,43.2,10.0,2020,2020-01
+ORD161,2020-01-21 00:00:00,Alice Smith,North,Consumer,Pens,Office Supplies,1321,343.46,26.0,2020,2020-01
+ORD605,2020-01-21 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,1243,111.87,9.0,2020,2020-01
+ORD1040,2020-01-21 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,1184,272.32,23.0,2020,2020-01
+ORD52,2020-01-24 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,1359,81.54,6.0,2020,2020-01
+ORD43,2020-01-26 00:00:00,Oscar King,East,Corporate,Sofa,Furniture,153,15.3,10.0,2020,2020-01
+ORD927,2020-01-31 00:00:00,Hannah Martin,West,Corporate,Monitor,Technology,1919,652.46,34.0,2020,2020-01
+ORD209,2020-02-02 00:00:00,Oscar King,East,Corporate,Pens,Office Supplies,336,87.36,26.0,2020,2020-02
+ORD404,2020-02-02 00:00:00,Nina Scott,North,Home Office,Office Chair,Furniture,1015,131.95,13.0,2020,2020-02
+ORD361,2020-02-04 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,1962,156.96,8.0,2020,2020-02
+ORD885,2020-02-04 00:00:00,Ian Clark,North,Consumer,Standing Desk,Furniture,829,198.96,24.0,2020,2020-02
+ORD1010,2020-02-04 00:00:00,George Harris,East,Consumer,Sofa,Furniture,1437,100.59,7.0,2020,2020-02
+ORD223,2020-02-05 00:00:00,Oscar King,East,Corporate,Laptop,Technology,88,14.08,16.0,2020,2020-02
+ORD290,2020-02-05 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,214,72.76,34.0,2020,2020-02
+ORD1079,2020-02-05 00:00:00,Ian Clark,North,Consumer,Printer Paper,Office Supplies,521,46.89,9.0,2020,2020-02
+ORD1178,2020-02-09 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,1864,111.84,6.0,2020,2020-02
+ORD1105,2020-02-10 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,1321,369.88,28.0,2020,2020-02
+ORD148,2020-02-12 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,873,209.52,24.0,2020,2020-02
+ORD204,2020-02-12 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,218,17.44,8.0,2020,2020-02
+ORD902,2020-02-13 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,353,84.72,24.0,2020,2020-02
+ORD455,2020-02-14 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1068,202.92,19.0,2020,2020-02
+ORD199,2020-02-15 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,1232,123.2,10.0,2020,2020-02
+ORD1088,2020-02-16 00:00:00,Nina Scott,North,Home Office,Sofa,Furniture,825,66.0,8.0,2020,2020-02
+ORD396,2020-02-17 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,1918,652.12,34.0,2020,2020-02
+ORD1072,2020-02-20 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1057,200.83,19.0,2020,2020-02
+ORD1082,2020-02-22 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,459,82.62,18.0,2020,2020-02
+ORD589,2020-02-25 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,1746,192.06,11.0,2020,2020-02
+ORD835,2020-02-25 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,990,247.5,25.0,2020,2020-02
+ORD488,2020-02-27 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,799,167.79,21.0,2020,2020-02
+ORD182,2020-03-01 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,1823,565.13,31.0,2020,2020-03
+ORD702,2020-03-01 00:00:00,Kevin White,South,Consumer,Tablet,Technology,1887,207.57,11.0,2020,2020-03
+ORD871,2020-03-05 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,1975,296.25,15.0,2020,2020-03
+ORD79,2020-03-07 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,543,157.47,29.0,2020,2020-03
+ORD553,2020-03-08 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,1375,440.0,32.0,2020,2020-03
+ORD295,2020-03-10 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,641,121.79,19.0,2020,2020-03
+ORD340,2020-03-10 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,1029,298.41,29.0,2020,2020-03
+ORD572,2020-03-10 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,1368,164.16,12.0,2020,2020-03
+ORD1083,2020-03-10 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,560,123.2,22.0,2020,2020-03
+ORD418,2020-03-11 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,1110,144.3,13.0,2020,2020-03
+ORD165,2020-03-13 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,832,183.04,22.0,2020,2020-03
+ORD1007,2020-03-15 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,1981,297.15,15.0,2020,2020-03
+ORD1011,2020-03-17 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,1580,173.8,11.0,2020,2020-03
+ORD915,2020-03-18 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,1678,184.58,11.0,2020,2020-03
+ORD986,2020-03-20 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,1596,191.52,12.0,2020,2020-03
+ORD785,2020-03-21 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,622,211.48,34.0,2020,2020-03
+ORD250,2020-03-22 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,461,124.47,27.0,2020,2020-03
+ORD484,2020-03-23 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,1114,89.12,8.0,2020,2020-03
+ORD692,2020-03-23 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,791,126.56,16.0,2020,2020-03
+ORD730,2020-03-23 00:00:00,Alice Smith,North,Consumer,Monitor,Technology,122,34.16,28.0,2020,2020-03
+ORD662,2020-03-26 00:00:00,Evan Davis,North,Corporate,Smartphone,Technology,1395,153.45,11.0,2020,2020-03
+ORD227,2020-03-27 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,1412,240.04,17.0,2020,2020-03
+ORD374,2020-03-27 00:00:00,Laura Hall,East,Corporate,Sofa,Furniture,1938,271.32,14.0,2020,2020-03
+ORD535,2020-03-27 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,317,60.23,19.0,2020,2020-03
+ORD634,2020-03-27 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,387,77.4,20.0,2020,2020-03
+ORD1057,2020-03-29 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,1360,462.4,34.0,2020,2020-03
+ORD394,2020-03-30 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1105,132.6,12.0,2020,2020-03
+ORD381,2020-03-31 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,466,153.78,33.0,2020,2020-03
+ORD838,2020-04-06 00:00:00,Laura Hall,East,Corporate,Sofa,Furniture,462,73.92,16.0,2020,2020-04
+ORD688,2020-04-09 00:00:00,Bob Jones,South,Corporate,Standing Desk,Furniture,1473,324.06,22.0,2020,2020-04
+ORD66,2020-04-11 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,512,117.76,23.0,2020,2020-04
+ORD206,2020-04-11 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,1498,119.84,8.0,2020,2020-04
+ORD167,2020-04-13 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,480,124.8,26.0,2020,2020-04
+ORD549,2020-04-13 00:00:00,Mike Allen,West,Consumer,Printer Paper,Office Supplies,1228,184.2,15.0,2020,2020-04
+ORD368,2020-04-14 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,1546,293.74,19.0,2020,2020-04
+ORD695,2020-04-14 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,499,134.73,27.0,2020,2020-04
+ORD205,2020-04-16 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,1373,123.57,9.0,2020,2020-04
+ORD616,2020-04-18 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,1334,453.56,34.0,2020,2020-04
+ORD239,2020-04-19 00:00:00,Mike Allen,West,Consumer,Printer Paper,Office Supplies,1504,391.04,26.0,2020,2020-04
+ORD390,2020-04-19 00:00:00,Laura Hall,East,Corporate,Tablet,Technology,452,31.64,7.0,2020,2020-04
+ORD193,2020-04-20 00:00:00,Laura Hall,East,Corporate,Monitor,Technology,425,136.0,32.0,2020,2020-04
+ORD583,2020-04-20 00:00:00,Hannah Martin,West,Corporate,Sofa,Furniture,1539,307.8,20.0,2020,2020-04
+ORD60,2020-04-21 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,944,302.08,32.0,2020,2020-04
+ORD937,2020-04-21 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,1321,396.3,30.0,2020,2020-04
+ORD126,2020-04-22 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,232,67.28,29.0,2020,2020-04
+ORD639,2020-04-22 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,514,143.92,28.0,2020,2020-04
+ORD309,2020-04-23 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,837,66.96,8.0,2020,2020-04
+ORD516,2020-04-27 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,1924,384.8,20.0,2020,2020-04
+ORD1150,2020-04-28 00:00:00,Oscar King,East,Corporate,Monitor,Technology,1023,245.52,24.0,2020,2020-04
+ORD267,2020-04-29 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,1340,67.0,5.0,2020,2020-04
+ORD92,2020-04-30 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,507,172.38,34.0,2020,2020-04
+ORD72,2020-05-01 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,1640,360.8,22.0,2020,2020-05
+ORD337,2020-05-01 00:00:00,Nina Scott,North,Home Office,Printer Paper,Office Supplies,1232,271.04,22.0,2020,2020-05
+ORD999,2020-05-01 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1477,487.41,33.0,2020,2020-05
+ORD1059,2020-05-01 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,742,66.78,9.0,2020,2020-05
+ORD705,2020-05-03 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,1112,300.24,27.0,2020,2020-05
+ORD402,2020-05-04 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,1547,201.11,13.0,2020,2020-05
+ORD357,2020-05-05 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,1770,265.5,15.0,2020,2020-05
+ORD334,2020-05-06 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,378,64.26,17.0,2020,2020-05
+ORD679,2020-05-06 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1286,77.16,6.0,2020,2020-05
+ORD1028,2020-05-08 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,869,139.04,16.0,2020,2020-05
+ORD164,2020-05-10 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,420,54.6,13.0,2020,2020-05
+ORD212,2020-05-10 00:00:00,Charlie Brown,East,Home Office,Monitor,Technology,758,219.82,29.0,2020,2020-05
+ORD422,2020-05-10 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,449,125.72,28.0,2020,2020-05
+ORD528,2020-05-13 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,439,122.92,28.0,2020,2020-05
+ORD734,2020-05-13 00:00:00,Kevin White,South,Consumer,Monitor,Technology,406,133.98,33.0,2020,2020-05
+ORD1194,2020-05-13 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,257,69.39,27.0,2020,2020-05
+ORD793,2020-05-15 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,172,18.92,11.0,2020,2020-05
+ORD468,2020-05-19 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,1612,80.6,5.0,2020,2020-05
+ORD693,2020-05-21 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,1548,433.44,28.0,2020,2020-05
+ORD700,2020-05-21 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,1457,189.41,13.0,2020,2020-05
+ORD190,2020-05-22 00:00:00,Oscar King,East,Corporate,Monitor,Technology,1388,111.04,8.0,2020,2020-05
+ORD934,2020-05-24 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,53,4.77,9.0,2020,2020-05
+ORD1145,2020-05-25 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,889,142.24,16.0,2020,2020-05
+ORD555,2020-05-30 00:00:00,Bob Jones,South,Corporate,Binders,Office Supplies,516,175.44,34.0,2020,2020-05
+ORD440,2020-05-31 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,734,190.84,26.0,2020,2020-05
+ORD994,2020-05-31 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,814,130.24,16.0,2020,2020-05
+ORD225,2020-06-03 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,1912,210.32,11.0,2020,2020-06
+ORD876,2020-06-04 00:00:00,Ian Clark,North,Consumer,Binders,Office Supplies,1059,158.85,15.0,2020,2020-06
+ORD804,2020-06-05 00:00:00,George Harris,East,Consumer,Smartphone,Technology,1325,371.0,28.0,2020,2020-06
+ORD502,2020-06-06 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,507,55.77,11.0,2020,2020-06
+ORD618,2020-06-06 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,245,26.95,11.0,2020,2020-06
+ORD1018,2020-06-06 00:00:00,George Harris,East,Consumer,Smartphone,Technology,1582,79.1,5.0,2020,2020-06
+ORD691,2020-06-09 00:00:00,Charlie Brown,East,Home Office,Pens,Office Supplies,1389,236.13,17.0,2020,2020-06
+ORD912,2020-06-09 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,1296,233.28,18.0,2020,2020-06
+ORD872,2020-06-10 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1991,438.02,22.0,2020,2020-06
+ORD444,2020-06-12 00:00:00,Mike Allen,West,Consumer,Laptop,Technology,1161,139.32,12.0,2020,2020-06
+ORD22,2020-06-13 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,1300,91.0,7.0,2020,2020-06
+ORD216,2020-06-15 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,1940,291.0,15.0,2020,2020-06
+ORD837,2020-06-16 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,580,133.4,23.0,2020,2020-06
+ORD65,2020-06-19 00:00:00,Charlie Brown,East,Home Office,Tablet,Technology,1781,463.06,26.0,2020,2020-06
+ORD122,2020-06-19 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,1511,392.86,26.0,2020,2020-06
+ORD114,2020-06-21 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,1024,245.76,24.0,2020,2020-06
+ORD710,2020-06-21 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,567,147.42,26.0,2020,2020-06
+ORD314,2020-06-26 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,937,65.59,7.0,2020,2020-06
+ORD831,2020-06-27 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1959,430.98,22.0,2020,2020-06
+ORD952,2020-06-27 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,1267,380.1,30.0,2020,2020-06
+ORD709,2020-06-29 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,333,99.9,30.0,2020,2020-06
+ORD822,2020-06-29 00:00:00,Mike Allen,West,Consumer,Office Chair,Furniture,1059,105.9,10.0,2020,2020-06
+ORD109,2020-07-01 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,55,17.05,31.0,2020,2020-07
+ORD1068,2020-07-01 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,1441,345.84,24.0,2020,2020-07
+ORD37,2020-07-03 00:00:00,George Harris,East,Consumer,Laptop,Technology,1813,145.04,8.0,2020,2020-07
+ORD84,2020-07-03 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,1547,108.29,7.0,2020,2020-07
+ORD420,2020-07-07 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,951,209.22,22.0,2020,2020-07
+ORD588,2020-07-07 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,723,173.52,24.0,2020,2020-07
+ORD603,2020-07-07 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,438,26.28,6.0,2020,2020-07
+ORD121,2020-07-08 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,58,4.06,7.0,2020,2020-07
+ORD828,2020-07-08 00:00:00,Julia Adams,West,Home Office,Monitor,Technology,742,96.46,13.0,2020,2020-07
+ORD992,2020-07-10 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,424,131.44,31.0,2020,2020-07
+ORD570,2020-07-12 00:00:00,Diana Prince,West,Consumer,Monitor,Technology,987,59.22,6.0,2020,2020-07
+ORD68,2020-07-13 00:00:00,Ian Clark,North,Consumer,Binders,Office Supplies,1682,134.56,8.0,2020,2020-07
+ORD796,2020-07-16 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,160,17.6,11.0,2020,2020-07
+ORD64,2020-07-17 00:00:00,George Harris,East,Consumer,Laptop,Technology,719,150.99,21.0,2020,2020-07
+ORD749,2020-07-17 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,1332,186.48,14.0,2020,2020-07
+ORD552,2020-07-19 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,1354,216.64,16.0,2020,2020-07
+ORD1101,2020-07-20 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,248,34.72,14.0,2020,2020-07
+ORD763,2020-07-22 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,1129,101.61,9.0,2020,2020-07
+ORD1093,2020-07-22 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,1162,313.74,27.0,2020,2020-07
+ORD1192,2020-07-23 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,98,32.34,33.0,2020,2020-07
+ORD769,2020-07-24 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,1164,69.84,6.0,2020,2020-07
+ORD1173,2020-07-24 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,649,77.88,12.0,2020,2020-07
+ORD438,2020-07-27 00:00:00,Alice Smith,North,Consumer,Tablet,Technology,1642,114.94,7.0,2020,2020-07
+ORD758,2020-07-28 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,599,59.9,10.0,2020,2020-07
+ORD356,2020-07-29 00:00:00,Ian Clark,North,Consumer,Tablet,Technology,751,202.77,27.0,2020,2020-07
+ORD578,2020-07-30 00:00:00,Nina Scott,North,Home Office,Printer Paper,Office Supplies,1825,237.25,13.0,2020,2020-07
+ORD807,2020-07-30 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,387,127.71,33.0,2020,2020-07
+ORD721,2020-07-31 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,806,169.26,21.0,2020,2020-07
+ORD684,2020-08-01 00:00:00,George Harris,East,Consumer,Smartphone,Technology,1645,296.1,18.0,2020,2020-08
+ORD645,2020-08-02 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,744,133.92,18.0,2020,2020-08
+ORD648,2020-08-03 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,1863,577.53,31.0,2020,2020-08
+ORD477,2020-08-05 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,954,171.72,18.0,2020,2020-08
+ORD1026,2020-08-09 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,1463,395.01,27.0,2020,2020-08
+ORD642,2020-08-10 00:00:00,Hannah Martin,West,Corporate,Sofa,Furniture,1039,72.73,7.0,2020,2020-08
+ORD29,2020-08-13 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,503,140.84,28.0,2020,2020-08
+ORD849,2020-08-13 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,616,36.96,6.0,2020,2020-08
+ORD1038,2020-08-13 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1264,278.08,22.0,2020,2020-08
+ORD560,2020-08-16 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,1415,99.05,7.0,2020,2020-08
+ORD331,2020-08-18 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,230,23.0,10.0,2020,2020-08
+ORD400,2020-08-18 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,1134,283.5,25.0,2020,2020-08
+ORD471,2020-08-20 00:00:00,Kevin White,South,Consumer,Standing Desk,Furniture,667,100.05,15.0,2020,2020-08
+ORD1074,2020-08-23 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,869,95.59,11.0,2020,2020-08
+ORD543,2020-08-26 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,1193,59.65,5.0,2020,2020-08
+ORD1034,2020-08-28 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,1192,262.24,22.0,2020,2020-08
+ORD861,2020-08-29 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1317,237.06,18.0,2020,2020-08
+ORD233,2020-08-30 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,1113,89.04,8.0,2020,2020-08
+ORD465,2020-08-30 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1733,121.31,7.0,2020,2020-08
+ORD598,2020-08-30 00:00:00,Hannah Martin,West,Corporate,Smartphone,Technology,132,9.24,7.0,2020,2020-08
+ORD715,2020-08-30 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,641,192.3,30.0,2020,2020-08
+ORD140,2020-09-02 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,1962,313.92,16.0,2020,2020-09
+ORD5,2020-09-03 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,109,33.79,31.0,2020,2020-09
+ORD112,2020-09-08 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,255,17.85,7.0,2020,2020-09
+ORD435,2020-09-08 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,155,35.65,23.0,2020,2020-09
+ORD1124,2020-09-09 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,1923,346.14,18.0,2020,2020-09
+ORD881,2020-09-11 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,1836,91.8,5.0,2020,2020-09
+ORD957,2020-09-12 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,170,56.1,33.0,2020,2020-09
+ORD530,2020-09-15 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,1491,253.47,17.0,2020,2020-09
+ORD470,2020-09-16 00:00:00,Fiona Gallagher,South,Home Office,Sofa,Furniture,85,21.25,25.0,2020,2020-09
+ORD984,2020-09-16 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,374,78.54,21.0,2020,2020-09
+ORD610,2020-09-18 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,828,157.32,19.0,2020,2020-09
+ORD768,2020-09-18 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,433,99.59,23.0,2020,2020-09
+ORD547,2020-09-19 00:00:00,Nina Scott,North,Home Office,Binders,Office Supplies,1199,119.9,10.0,2020,2020-09
+ORD826,2020-09-21 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,1623,438.21,27.0,2020,2020-09
+ORD4,2020-09-23 00:00:00,Laura Hall,East,Corporate,Monitor,Technology,1930,366.7,19.0,2020,2020-09
+ORD354,2020-09-23 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,1198,275.54,23.0,2020,2020-09
+ORD1167,2020-09-23 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,60,18.6,31.0,2020,2020-09
+ORD168,2020-09-25 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,1195,83.65,7.0,2020,2020-09
+ORD1096,2020-09-25 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1313,446.42,34.0,2020,2020-09
+ORD1014,2020-09-29 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,194,21.34,11.0,2020,2020-09
+ORD1127,2020-09-30 00:00:00,George Harris,East,Consumer,Sofa,Furniture,428,81.32,19.0,2020,2020-09
+ORD305,2020-10-02 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,1665,83.25,5.0,2020,2020-10
+ORD633,2020-10-05 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,221,39.78,18.0,2020,2020-10
+ORD827,2020-10-06 00:00:00,Nina Scott,North,Home Office,Sofa,Furniture,1621,405.25,25.0,2020,2020-10
+ORD255,2020-10-07 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1827,602.91,33.0,2020,2020-10
+ORD271,2020-10-07 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,958,287.4,30.0,2020,2020-10
+ORD1033,2020-10-07 00:00:00,Kevin White,South,Consumer,Binders,Office Supplies,1636,490.8,30.0,2020,2020-10
+ORD778,2020-10-10 00:00:00,Diana Prince,West,Consumer,Printer Paper,Office Supplies,509,25.45,5.0,2020,2020-10
+ORD627,2020-10-11 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,137,15.07,11.0,2020,2020-10
+ORD1000,2020-10-12 00:00:00,George Harris,East,Consumer,Sofa,Furniture,1755,87.75,5.0,2020,2020-10
+ORD36,2020-10-13 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1883,395.43,21.0,2020,2020-10
+ORD115,2020-10-13 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,74,17.76,24.0,2020,2020-10
+ORD1102,2020-10-13 00:00:00,Kevin White,South,Consumer,Standing Desk,Furniture,1540,400.4,26.0,2020,2020-10
+ORD708,2020-10-14 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,1094,120.34,11.0,2020,2020-10
+ORD987,2020-10-14 00:00:00,Evan Davis,North,Corporate,Laptop,Technology,402,40.2,10.0,2020,2020-10
+ORD479,2020-10-16 00:00:00,Oscar King,East,Corporate,Sofa,Furniture,1911,515.97,27.0,2020,2020-10
+ORD747,2020-10-16 00:00:00,Fiona Gallagher,South,Home Office,Sofa,Furniture,564,135.36,24.0,2020,2020-10
+ORD301,2020-10-18 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,1260,403.2,32.0,2020,2020-10
+ORD335,2020-10-20 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,1497,164.67,11.0,2020,2020-10
+ORD458,2020-10-22 00:00:00,George Harris,East,Consumer,Printer Paper,Office Supplies,214,17.12,8.0,2020,2020-10
+ORD462,2020-10-23 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1246,211.82,17.0,2020,2020-10
+ORD696,2020-10-24 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,1785,571.2,32.0,2020,2020-10
+ORD738,2020-10-27 00:00:00,Nina Scott,North,Home Office,Pens,Office Supplies,197,47.28,24.0,2020,2020-10
+ORD735,2020-10-28 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,670,201.0,30.0,2020,2020-10
+ORD226,2020-10-29 00:00:00,Evan Davis,North,Corporate,Pens,Office Supplies,1871,130.97,7.0,2020,2020-10
+ORD745,2020-10-31 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,1121,190.57,17.0,2020,2020-10
+ORD908,2020-10-31 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,1535,353.05,23.0,2020,2020-10
+ORD1200,2020-10-31 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,1255,112.95,9.0,2020,2020-10
+ORD1115,2020-11-02 00:00:00,Nina Scott,North,Home Office,Binders,Office Supplies,1698,152.82,9.0,2020,2020-11
+ORD96,2020-11-06 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,1435,186.55,13.0,2020,2020-11
+ORD579,2020-11-06 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,927,203.94,22.0,2020,2020-11
+ORD751,2020-11-07 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,1959,666.06,34.0,2020,2020-11
+ORD667,2020-11-08 00:00:00,Charlie Brown,East,Home Office,Pens,Office Supplies,784,203.84,26.0,2020,2020-11
+ORD1052,2020-11-11 00:00:00,Hannah Martin,West,Corporate,Sofa,Furniture,597,101.49,17.0,2020,2020-11
+ORD386,2020-11-12 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,292,46.72,16.0,2020,2020-11
+ORD1090,2020-11-12 00:00:00,Fiona Gallagher,South,Home Office,Office Chair,Furniture,1328,172.64,13.0,2020,2020-11
+ORD1138,2020-11-16 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1560,530.4,34.0,2020,2020-11
+ORD476,2020-11-17 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,937,290.47,31.0,2020,2020-11
+ORD46,2020-11-20 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,1800,198.0,11.0,2020,2020-11
+ORD431,2020-11-20 00:00:00,Diana Prince,West,Consumer,Office Chair,Furniture,363,79.86,22.0,2020,2020-11
+ORD860,2020-11-20 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,772,69.48,9.0,2020,2020-11
+ORD219,2020-11-24 00:00:00,George Harris,East,Consumer,Laptop,Technology,1735,312.3,18.0,2020,2020-11
+ORD706,2020-11-26 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1493,358.32,24.0,2020,2020-11
+ORD411,2020-11-27 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,561,151.47,27.0,2020,2020-11
+ORD296,2020-11-29 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,1201,408.34,34.0,2020,2020-11
+ORD278,2020-11-30 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,1614,161.4,10.0,2020,2020-11
+ORD157,2020-12-01 00:00:00,Diana Prince,West,Consumer,Laptop,Technology,640,166.4,26.0,2020,2020-12
+ORD195,2020-12-01 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,1861,483.86,26.0,2020,2020-12
+ORD382,2020-12-01 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,1158,231.6,20.0,2020,2020-12
+ORD1044,2020-12-04 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,1924,481.0,25.0,2020,2020-12
+ORD599,2020-12-06 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,952,76.16,8.0,2020,2020-12
+ORD1128,2020-12-06 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,59,17.7,30.0,2020,2020-12
+ORD61,2020-12-07 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,1113,267.12,24.0,2020,2020-12
+ORD289,2020-12-08 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,1608,482.4,30.0,2020,2020-12
+ORD503,2020-12-08 00:00:00,Charlie Brown,East,Home Office,Monitor,Technology,487,24.35,5.0,2020,2020-12
+ORD809,2020-12-08 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,1019,254.75,25.0,2020,2020-12
+ORD151,2020-12-11 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1439,402.92,28.0,2020,2020-12
+ORD409,2020-12-11 00:00:00,Oscar King,East,Corporate,Sofa,Furniture,1633,522.56,32.0,2020,2020-12
+ORD1119,2020-12-11 00:00:00,Hannah Martin,West,Corporate,Tablet,Technology,1047,324.57,31.0,2020,2020-12
+ORD839,2020-12-12 00:00:00,Evan Davis,North,Corporate,Laptop,Technology,504,100.8,20.0,2020,2020-12
+ORD723,2020-12-13 00:00:00,Laura Hall,East,Corporate,Printer Paper,Office Supplies,1346,417.26,31.0,2020,2020-12
+ORD617,2020-12-14 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,50,8.5,17.0,2020,2020-12
+ORD718,2020-12-14 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,835,167.0,20.0,2020,2020-12
+ORD1146,2020-12-14 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,1344,120.96,9.0,2020,2020-12
+ORD11,2020-12-17 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,1647,461.16,28.0,2020,2020-12
+ORD615,2020-12-20 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,1408,112.64,8.0,2020,2020-12
+ORD841,2020-12-22 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,520,98.8,19.0,2020,2020-12
+ORD772,2020-12-23 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,1267,177.38,14.0,2020,2020-12
+ORD951,2020-12-26 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,618,129.78,21.0,2020,2020-12
+ORD965,2020-12-27 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,1652,313.88,19.0,2020,2020-12
+ORD668,2020-12-30 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,534,117.48,22.0,2020,2020-12
+ORD213,2021-01-01 00:00:00,Alice Smith,North,Consumer,Monitor,Technology,498,44.82,9.0,2021,2021-01
+ORD1189,2021-01-01 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,1312,144.32,11.0,2021,2021-01
+ORD158,2021-01-03 00:00:00,Laura Hall,East,Corporate,Standing Desk,Furniture,1637,327.4,20.0,2021,2021-01
+ORD525,2021-01-03 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,1874,449.76,24.0,2021,2021-01
+ORD24,2021-01-04 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,329,23.03,7.0,2021,2021-01
+ORD1187,2021-01-06 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,857,291.38,34.0,2021,2021-01
+ORD1023,2021-01-07 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,1974,493.5,25.0,2021,2021-01
+ORD532,2021-01-13 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,148,48.84,33.0,2021,2021-01
+ORD1030,2021-01-13 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,460,133.4,29.0,2021,2021-01
+ORD139,2021-01-15 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,1126,157.64,14.0,2021,2021-01
+ORD814,2021-01-15 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,808,105.04,13.0,2021,2021-01
+ORD230,2021-01-17 00:00:00,George Harris,East,Consumer,Laptop,Technology,1005,281.4,28.0,2021,2021-01
+ORD554,2021-01-18 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,826,165.2,20.0,2021,2021-01
+ORD1039,2021-01-18 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,735,73.5,10.0,2021,2021-01
+ORD1158,2021-01-19 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,1082,270.5,25.0,2021,2021-01
+ORD379,2021-01-20 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,627,169.29,27.0,2021,2021-01
+ORD376,2021-01-24 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,242,26.62,11.0,2021,2021-01
+ORD433,2021-01-24 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,589,94.24,16.0,2021,2021-01
+ORD1184,2021-01-25 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,1531,168.41,11.0,2021,2021-01
+ORD42,2021-01-26 00:00:00,Nina Scott,North,Home Office,Printer Paper,Office Supplies,925,138.75,15.0,2021,2021-01
+ORD596,2021-01-27 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,1139,125.29,11.0,2021,2021-01
+ORD801,2021-01-27 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,1902,456.48,24.0,2021,2021-01
+ORD107,2021-01-30 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,1809,325.62,18.0,2021,2021-01
+ORD86,2021-01-31 00:00:00,Charlie Brown,East,Home Office,Monitor,Technology,839,243.31,29.0,2021,2021-01
+ORD664,2021-01-31 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,1833,586.56,32.0,2021,2021-01
+ORD756,2021-01-31 00:00:00,Fiona Gallagher,South,Home Office,Office Chair,Furniture,507,40.56,8.0,2021,2021-01
+ORD73,2021-02-01 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,1519,303.8,20.0,2021,2021-02
+ORD3,2021-02-02 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,102,14.28,14.0,2021,2021-02
+ORD27,2021-02-02 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,1716,154.44,9.0,2021,2021-02
+ORD938,2021-02-02 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,1637,81.85,5.0,2021,2021-02
+ORD274,2021-02-03 00:00:00,George Harris,East,Consumer,Laptop,Technology,1253,225.54,18.0,2021,2021-02
+ORD473,2021-02-04 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,50,16.0,32.0,2021,2021-02
+ORD967,2021-02-05 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,1285,167.05,13.0,2021,2021-02
+ORD541,2021-02-06 00:00:00,George Harris,East,Consumer,Laptop,Technology,1818,272.7,15.0,2021,2021-02
+ORD1075,2021-02-07 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,471,94.2,20.0,2021,2021-02
+ORD658,2021-02-08 00:00:00,Evan Davis,North,Corporate,Smartphone,Technology,761,175.03,23.0,2021,2021-02
+ORD338,2021-02-10 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,1056,116.16,11.0,2021,2021-02
+ORD808,2021-02-10 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,304,72.96,24.0,2021,2021-02
+ORD229,2021-02-11 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,1120,123.2,11.0,2021,2021-02
+ORD298,2021-02-15 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,1350,418.5,31.0,2021,2021-02
+ORD677,2021-02-16 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,1349,458.66,34.0,2021,2021-02
+ORD733,2021-02-16 00:00:00,Oscar King,East,Corporate,Laptop,Technology,1210,302.5,25.0,2021,2021-02
+ORD832,2021-02-17 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,1799,143.92,8.0,2021,2021-02
+ORD1157,2021-02-17 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,65,11.05,17.0,2021,2021-02
+ORD95,2021-02-23 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,1127,259.21,23.0,2021,2021-02
+ORD269,2021-02-23 00:00:00,George Harris,East,Consumer,Printer Paper,Office Supplies,600,102.0,17.0,2021,2021-02
+ORD367,2021-02-23 00:00:00,Oscar King,East,Corporate,Laptop,Technology,1911,496.86,26.0,2021,2021-02
+ORD531,2021-02-25 00:00:00,Evan Davis,North,Corporate,Binders,Office Supplies,1596,319.2,20.0,2021,2021-02
+ORD104,2021-03-01 00:00:00,George Harris,East,Consumer,Printer Paper,Office Supplies,879,246.12,28.0,2021,2021-03
+ORD818,2021-03-01 00:00:00,George Harris,East,Consumer,Sofa,Furniture,236,51.92,22.0,2021,2021-03
+ORD690,2021-03-02 00:00:00,Diana Prince,West,Consumer,Laptop,Technology,638,204.16,32.0,2021,2021-03
+ORD870,2021-03-02 00:00:00,Mike Allen,West,Consumer,Laptop,Technology,622,174.16,28.0,2021,2021-03
+ORD1191,2021-03-03 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,1275,255.0,20.0,2021,2021-03
+ORD184,2021-03-05 00:00:00,Bob Jones,South,Corporate,Tablet,Technology,420,25.2,6.0,2021,2021-03
+ORD412,2021-03-05 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,982,49.1,5.0,2021,2021-03
+ORD451,2021-03-05 00:00:00,Diana Prince,West,Consumer,Monitor,Technology,234,21.06,9.0,2021,2021-03
+ORD545,2021-03-05 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,1479,177.48,12.0,2021,2021-03
+ORD774,2021-03-06 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,637,210.21,33.0,2021,2021-03
+ORD784,2021-03-06 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,412,32.96,8.0,2021,2021-03
+ORD1186,2021-03-07 00:00:00,Fiona Gallagher,South,Home Office,Sofa,Furniture,867,190.74,22.0,2021,2021-03
+ORD142,2021-03-08 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,1751,350.2,20.0,2021,2021-03
+ORD973,2021-03-10 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,128,16.64,13.0,2021,2021-03
+ORD750,2021-03-14 00:00:00,Ian Clark,North,Consumer,Sofa,Furniture,916,183.2,20.0,2021,2021-03
+ORD899,2021-03-17 00:00:00,Mike Allen,West,Consumer,Monitor,Technology,1224,257.04,21.0,2021,2021-03
+ORD1112,2021-03-19 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,659,217.47,33.0,2021,2021-03
+ORD259,2021-03-20 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,1980,633.6,32.0,2021,2021-03
+ORD153,2021-03-21 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1830,384.3,21.0,2021,2021-03
+ORD419,2021-03-21 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,1407,393.96,28.0,2021,2021-03
+ORD1162,2021-03-23 00:00:00,George Harris,East,Consumer,Sofa,Furniture,1029,174.93,17.0,2021,2021-03
+ORD9,2021-03-24 00:00:00,Hannah Martin,West,Corporate,Monitor,Technology,1894,530.32,28.0,2021,2021-03
+ORD85,2021-03-27 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,888,53.28,6.0,2021,2021-03
+ORD135,2021-03-28 00:00:00,Ian Clark,North,Consumer,Tablet,Technology,344,27.52,8.0,2021,2021-03
+ORD755,2021-03-31 00:00:00,Kevin White,South,Consumer,Laptop,Technology,157,21.98,14.0,2021,2021-03
+ORD676,2021-04-03 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,1142,285.5,25.0,2021,2021-04
+ORD697,2021-04-05 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,775,93.0,12.0,2021,2021-04
+ORD651,2021-04-06 00:00:00,Julia Adams,West,Home Office,Office Chair,Furniture,1851,185.1,10.0,2021,2021-04
+ORD1012,2021-04-08 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,549,27.45,5.0,2021,2021-04
+ORD171,2021-04-09 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,670,160.8,24.0,2021,2021-04
+ORD265,2021-04-09 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,1434,315.48,22.0,2021,2021-04
+ORD393,2021-04-09 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,397,31.76,8.0,2021,2021-04
+ORD196,2021-04-10 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,762,106.68,14.0,2021,2021-04
+ORD306,2021-04-10 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1724,465.48,27.0,2021,2021-04
+ORD743,2021-04-10 00:00:00,Diana Prince,West,Consumer,Laptop,Technology,710,78.1,11.0,2021,2021-04
+ORD608,2021-04-11 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,377,33.93,9.0,2021,2021-04
+ORD8,2021-04-12 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,1305,247.95,19.0,2021,2021-04
+ORD238,2021-04-14 00:00:00,Laura Hall,East,Corporate,Tablet,Technology,1091,272.75,25.0,2021,2021-04
+ORD406,2021-04-15 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1368,95.76,7.0,2021,2021-04
+ORD283,2021-04-16 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,129,15.48,12.0,2021,2021-04
+ORD1017,2021-04-16 00:00:00,Evan Davis,North,Corporate,Pens,Office Supplies,1299,389.7,30.0,2021,2021-04
+ORD1097,2021-04-16 00:00:00,Kevin White,South,Consumer,Laptop,Technology,1569,517.77,33.0,2021,2021-04
+ORD106,2021-04-18 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,1935,193.5,10.0,2021,2021-04
+ORD576,2021-04-20 00:00:00,Oscar King,East,Corporate,Tablet,Technology,1474,471.68,32.0,2021,2021-04
+ORD919,2021-04-24 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,659,32.95,5.0,2021,2021-04
+ORD568,2021-04-26 00:00:00,Laura Hall,East,Corporate,Tablet,Technology,1444,216.6,15.0,2021,2021-04
+ORD1024,2021-04-30 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,460,87.4,19.0,2021,2021-04
+ORD26,2021-05-06 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,1150,207.0,18.0,2021,2021-05
+ORD614,2021-05-09 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,1046,282.42,27.0,2021,2021-05
+ORD741,2021-05-10 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,245,53.9,22.0,2021,2021-05
+ORD674,2021-05-11 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,1700,238.0,14.0,2021,2021-05
+ORD31,2021-05-12 00:00:00,Laura Hall,East,Corporate,Sofa,Furniture,803,168.63,21.0,2021,2021-05
+ORD637,2021-05-12 00:00:00,George Harris,East,Consumer,Printer Paper,Office Supplies,1815,108.9,6.0,2021,2021-05
+ORD753,2021-05-12 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,77,8.47,11.0,2021,2021-05
+ORD414,2021-05-14 00:00:00,Mike Allen,West,Consumer,Office Chair,Furniture,1202,204.34,17.0,2021,2021-05
+ORD907,2021-05-14 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,1183,130.13,11.0,2021,2021-05
+ORD1092,2021-05-14 00:00:00,Evan Davis,North,Corporate,Office Chair,Furniture,1141,159.74,14.0,2021,2021-05
+ORD130,2021-05-15 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,1249,424.66,34.0,2021,2021-05
+ORD799,2021-05-15 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,1244,373.2,30.0,2021,2021-05
+ORD843,2021-05-16 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,1074,53.7,5.0,2021,2021-05
+ORD806,2021-05-18 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,827,107.51,13.0,2021,2021-05
+ORD1043,2021-05-20 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,1529,229.35,15.0,2021,2021-05
+ORD1062,2021-05-21 00:00:00,Diana Prince,West,Consumer,Monitor,Technology,1139,159.46,14.0,2021,2021-05
+ORD1135,2021-05-21 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,263,73.64,28.0,2021,2021-05
+ORD685,2021-05-24 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,197,21.67,11.0,2021,2021-05
+ORD962,2021-05-24 00:00:00,Laura Hall,East,Corporate,Binders,Office Supplies,1386,291.06,21.0,2021,2021-05
+ORD189,2021-05-25 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,1434,86.04,6.0,2021,2021-05
+ORD800,2021-05-25 00:00:00,Oscar King,East,Corporate,Monitor,Technology,1762,546.22,31.0,2021,2021-05
+ORD17,2021-05-27 00:00:00,Evan Davis,North,Corporate,Office Chair,Furniture,911,300.63,33.0,2021,2021-05
+ORD887,2021-05-29 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,1658,165.8,10.0,2021,2021-05
+ORD794,2021-05-30 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,1169,397.46,34.0,2021,2021-05
+ORD526,2021-06-01 00:00:00,Kevin White,South,Consumer,Tablet,Technology,291,69.84,24.0,2021,2021-06
+ORD587,2021-06-01 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,1230,86.1,7.0,2021,2021-06
+ORD1067,2021-06-02 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,381,125.73,33.0,2021,2021-06
+ORD228,2021-06-03 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,172,53.32,31.0,2021,2021-06
+ORD891,2021-06-03 00:00:00,Hannah Martin,West,Corporate,Sofa,Furniture,1809,452.25,25.0,2021,2021-06
+ORD982,2021-06-03 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,736,66.24,9.0,2021,2021-06
+ORD51,2021-06-04 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,237,16.59,7.0,2021,2021-06
+ORD1116,2021-06-05 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,916,155.72,17.0,2021,2021-06
+ORD868,2021-06-06 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,1370,301.4,22.0,2021,2021-06
+ORD1089,2021-06-06 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,1426,427.8,30.0,2021,2021-06
+ORD660,2021-06-07 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,1918,421.96,22.0,2021,2021-06
+ORD320,2021-06-10 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,93,4.65,5.0,2021,2021-06
+ORD1164,2021-06-10 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,1068,320.4,30.0,2021,2021-06
+ORD1049,2021-06-12 00:00:00,Fiona Gallagher,South,Home Office,Pens,Office Supplies,1642,180.62,11.0,2021,2021-06
+ORD781,2021-06-14 00:00:00,George Harris,East,Consumer,Laptop,Technology,1076,53.8,5.0,2021,2021-06
+ORD851,2021-06-15 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,1944,330.48,17.0,2021,2021-06
+ORD277,2021-06-17 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,190,58.9,31.0,2021,2021-06
+ORD385,2021-06-17 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,1408,84.48,6.0,2021,2021-06
+ORD417,2021-06-17 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,335,100.5,30.0,2021,2021-06
+ORD812,2021-06-18 00:00:00,Mike Allen,West,Consumer,Printer Paper,Office Supplies,638,89.32,14.0,2021,2021-06
+ORD105,2021-06-21 00:00:00,Kevin White,South,Consumer,Standing Desk,Furniture,571,171.3,30.0,2021,2021-06
+ORD1199,2021-06-21 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,376,18.8,5.0,2021,2021-06
+ORD980,2021-06-22 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,1272,89.04,7.0,2021,2021-06
+ORD251,2021-06-23 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,1307,379.03,29.0,2021,2021-06
+ORD995,2021-06-24 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,1315,105.2,8.0,2021,2021-06
+ORD1106,2021-06-25 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,1616,177.76,11.0,2021,2021-06
+ORD523,2021-06-26 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,122,39.04,32.0,2021,2021-06
+ORD628,2021-06-29 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,1558,514.14,33.0,2021,2021-06
+ORD18,2021-07-02 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,691,186.57,27.0,2021,2021-07
+ORD450,2021-07-02 00:00:00,Oscar King,East,Corporate,Monitor,Technology,553,88.48,16.0,2021,2021-07
+ORD638,2021-07-02 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,463,134.27,29.0,2021,2021-07
+ORD35,2021-07-04 00:00:00,Bob Jones,South,Corporate,Pens,Office Supplies,641,211.53,33.0,2021,2021-07
+ORD208,2021-07-04 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,1386,360.36,26.0,2021,2021-07
+ORD777,2021-07-05 00:00:00,George Harris,East,Consumer,Monitor,Technology,1342,429.44,32.0,2021,2021-07
+ORD483,2021-07-06 00:00:00,Ian Clark,North,Consumer,Tablet,Technology,1589,397.25,25.0,2021,2021-07
+ORD983,2021-07-06 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,1150,149.5,13.0,2021,2021-07
+ORD1110,2021-07-07 00:00:00,Oscar King,East,Corporate,Tablet,Technology,229,45.8,20.0,2021,2021-07
+ORD14,2021-07-09 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,945,321.3,34.0,2021,2021-07
+ORD377,2021-07-11 00:00:00,Alice Smith,North,Consumer,Tablet,Technology,473,33.11,7.0,2021,2021-07
+ORD977,2021-07-14 00:00:00,Bob Jones,South,Corporate,Pens,Office Supplies,1183,366.73,31.0,2021,2021-07
+ORD632,2021-07-15 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,1597,335.37,21.0,2021,2021-07
+ORD481,2021-07-16 00:00:00,Bob Jones,South,Corporate,Binders,Office Supplies,203,14.21,7.0,2021,2021-07
+ORD1117,2021-07-17 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,632,139.04,22.0,2021,2021-07
+ORD711,2021-07-18 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,1517,166.87,11.0,2021,2021-07
+ORD281,2021-07-19 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,461,27.66,6.0,2021,2021-07
+ORD312,2021-07-19 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,1219,280.37,23.0,2021,2021-07
+ORD497,2021-07-20 00:00:00,Ian Clark,North,Consumer,Printer Paper,Office Supplies,605,205.7,34.0,2021,2021-07
+ORD493,2021-07-23 00:00:00,Evan Davis,North,Corporate,Binders,Office Supplies,263,55.23,21.0,2021,2021-07
+ORD427,2021-07-28 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,858,51.48,6.0,2021,2021-07
+ORD152,2021-07-30 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,1465,190.45,13.0,2021,2021-07
+ORD767,2021-07-30 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,1770,212.4,12.0,2021,2021-07
+ORD981,2021-08-04 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,1002,330.66,33.0,2021,2021-08
+ORD1196,2021-08-05 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,1599,255.84,16.0,2021,2021-08
+ORD855,2021-08-06 00:00:00,George Harris,East,Consumer,Printer Paper,Office Supplies,1866,522.48,28.0,2021,2021-08
+ORD903,2021-08-08 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,644,103.04,16.0,2021,2021-08
+ORD103,2021-08-09 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,1873,337.14,18.0,2021,2021-08
+ORD387,2021-08-09 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,859,77.31,9.0,2021,2021-08
+ORD146,2021-08-10 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,1668,550.44,33.0,2021,2021-08
+ORD284,2021-08-10 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,1445,375.7,26.0,2021,2021-08
+ORD842,2021-08-11 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,652,208.64,32.0,2021,2021-08
+ORD202,2021-08-12 00:00:00,Laura Hall,East,Corporate,Tablet,Technology,729,247.86,34.0,2021,2021-08
+ORD119,2021-08-14 00:00:00,Bob Jones,South,Corporate,Binders,Office Supplies,407,130.24,32.0,2021,2021-08
+ORD1133,2021-08-15 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,383,49.79,13.0,2021,2021-08
+ORD798,2021-08-17 00:00:00,Ian Clark,North,Consumer,Binders,Office Supplies,142,35.5,25.0,2021,2021-08
+ORD682,2021-08-19 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,308,86.24,28.0,2021,2021-08
+ORD333,2021-08-20 00:00:00,Julia Adams,West,Home Office,Office Chair,Furniture,620,117.8,19.0,2021,2021-08
+ORD1071,2021-08-22 00:00:00,George Harris,East,Consumer,Smartphone,Technology,1496,74.8,5.0,2021,2021-08
+ORD88,2021-08-23 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,310,34.1,11.0,2021,2021-08
+ORD961,2021-08-23 00:00:00,Ian Clark,North,Consumer,Standing Desk,Furniture,1258,113.22,9.0,2021,2021-08
+ORD1161,2021-08-23 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,354,35.4,10.0,2021,2021-08
+ORD252,2021-08-24 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,1080,302.4,28.0,2021,2021-08
+ORD609,2021-08-27 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,1509,497.97,33.0,2021,2021-08
+ORD166,2021-09-01 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,116,26.68,23.0,2021,2021-09
+ORD1001,2021-09-01 00:00:00,Bob Jones,South,Corporate,Tablet,Technology,1119,302.13,27.0,2021,2021-09
+ORD1050,2021-09-01 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,1999,659.67,33.0,2021,2021-09
+ORD63,2021-09-06 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,1494,164.34,11.0,2021,2021-09
+ORD759,2021-09-06 00:00:00,George Harris,East,Consumer,Monitor,Technology,1255,313.75,25.0,2021,2021-09
+ORD235,2021-09-08 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,96,9.6,10.0,2021,2021-09
+ORD401,2021-09-08 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,1888,264.32,14.0,2021,2021-09
+ORD643,2021-09-08 00:00:00,Charlie Brown,East,Home Office,Printer Paper,Office Supplies,1411,141.1,10.0,2021,2021-09
+ORD517,2021-09-09 00:00:00,Bob Jones,South,Corporate,Binders,Office Supplies,1031,164.96,16.0,2021,2021-09
+ORD586,2021-09-09 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,1605,321.0,20.0,2021,2021-09
+ORD143,2021-09-10 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,1664,299.52,18.0,2021,2021-09
+ORD495,2021-09-10 00:00:00,Laura Hall,East,Corporate,Printer Paper,Office Supplies,1974,315.84,16.0,2021,2021-09
+ORD591,2021-09-11 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,193,40.53,21.0,2021,2021-09
+ORD1160,2021-09-12 00:00:00,Fiona Gallagher,South,Home Office,Sofa,Furniture,1849,591.68,32.0,2021,2021-09
+ORD188,2021-09-13 00:00:00,Alice Smith,North,Consumer,Pens,Office Supplies,606,72.72,12.0,2021,2021-09
+ORD536,2021-09-15 00:00:00,Bob Jones,South,Corporate,Pens,Office Supplies,991,178.38,18.0,2021,2021-09
+ORD500,2021-09-16 00:00:00,Diana Prince,West,Consumer,Laptop,Technology,1774,266.1,15.0,2021,2021-09
+ORD100,2021-09-17 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,399,115.71,29.0,2021,2021-09
+ORD459,2021-09-17 00:00:00,Hannah Martin,West,Corporate,Smartphone,Technology,153,22.95,15.0,2021,2021-09
+ORD640,2021-09-20 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,50,7.5,15.0,2021,2021-09
+ORD507,2021-09-21 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,1637,294.66,18.0,2021,2021-09
+ORD848,2021-09-22 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,1560,171.6,11.0,2021,2021-09
+ORD326,2021-09-24 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,1966,530.82,27.0,2021,2021-09
+ORD33,2021-09-25 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,399,115.71,29.0,2021,2021-09
+ORD631,2021-09-25 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,1790,519.1,29.0,2021,2021-09
+ORD341,2021-09-27 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,432,43.2,10.0,2021,2021-09
+ORD563,2021-09-27 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,864,164.16,19.0,2021,2021-09
+ORD1131,2021-09-28 00:00:00,Oscar King,East,Corporate,Monitor,Technology,1788,303.96,17.0,2021,2021-09
+ORD378,2021-09-29 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,394,51.22,13.0,2021,2021-09
+ORD815,2021-09-30 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,66,13.86,21.0,2021,2021-09
+ORD214,2021-10-01 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,408,73.44,18.0,2021,2021-10
+ORD98,2021-10-03 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,1353,175.89,13.0,2021,2021-10
+ORD222,2021-10-04 00:00:00,George Harris,East,Consumer,Sofa,Furniture,1253,125.3,10.0,2021,2021-10
+ORD556,2021-10-04 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,779,93.48,12.0,2021,2021-10
+ORD1153,2021-10-04 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,1903,152.24,8.0,2021,2021-10
+ORD299,2021-10-07 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1149,206.82,18.0,2021,2021-10
+ORD829,2021-10-08 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,1813,90.65,5.0,2021,2021-10
+ORD1056,2021-10-10 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,1604,513.28,32.0,2021,2021-10
+ORD813,2021-10-11 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,418,71.06,17.0,2021,2021-10
+ORD724,2021-10-12 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,115,17.25,15.0,2021,2021-10
+ORD1070,2021-10-12 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1997,259.61,13.0,2021,2021-10
+ORD974,2021-10-13 00:00:00,Hannah Martin,West,Corporate,Tablet,Technology,1255,62.75,5.0,2021,2021-10
+ORD217,2021-10-14 00:00:00,Ian Clark,North,Consumer,Monitor,Technology,1193,167.02,14.0,2021,2021-10
+ORD797,2021-10-14 00:00:00,Oscar King,East,Corporate,Tablet,Technology,1596,271.32,17.0,2021,2021-10
+ORD989,2021-10-15 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,1693,135.44,8.0,2021,2021-10
+ORD1149,2021-10-17 00:00:00,Ian Clark,North,Consumer,Sofa,Furniture,151,30.2,20.0,2021,2021-10
+ORD78,2021-10-18 00:00:00,Julia Adams,West,Home Office,Monitor,Technology,1067,245.41,23.0,2021,2021-10
+ORD322,2021-10-18 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,126,21.42,17.0,2021,2021-10
+ORD480,2021-10-18 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,1492,268.56,18.0,2021,2021-10
+ORD867,2021-10-19 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,1756,316.08,18.0,2021,2021-10
+ORD48,2021-10-21 00:00:00,Diana Prince,West,Consumer,Sofa,Furniture,1261,378.3,30.0,2021,2021-10
+ORD179,2021-10-21 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,614,104.38,17.0,2021,2021-10
+ORD318,2021-10-21 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,879,140.64,16.0,2021,2021-10
+ORD666,2021-10-21 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,599,185.69,31.0,2021,2021-10
+ORD819,2021-10-22 00:00:00,Diana Prince,West,Consumer,Printer Paper,Office Supplies,1634,179.74,11.0,2021,2021-10
+ORD372,2021-10-25 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,1874,356.06,19.0,2021,2021-10
+ORD670,2021-10-26 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,1799,413.77,23.0,2021,2021-10
+ORD1020,2021-10-26 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,1682,117.74,7.0,2021,2021-10
+ORD257,2021-10-27 00:00:00,Julia Adams,West,Home Office,Office Chair,Furniture,1110,99.9,9.0,2021,2021-10
+ORD622,2021-10-27 00:00:00,Bob Jones,South,Corporate,Binders,Office Supplies,1136,272.64,24.0,2021,2021-10
+ORD1163,2021-10-27 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,1920,576.0,30.0,2021,2021-10
+ORD1142,2021-10-28 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,247,64.22,26.0,2021,2021-10
+ORD136,2021-10-29 00:00:00,George Harris,East,Consumer,Laptop,Technology,1955,625.6,32.0,2021,2021-10
+ORD441,2021-10-29 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,122,39.04,32.0,2021,2021-10
+ORD89,2021-10-30 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,822,213.72,26.0,2021,2021-10
+ORD559,2021-11-01 00:00:00,Bob Jones,South,Corporate,Standing Desk,Furniture,1918,402.78,21.0,2021,2021-11
+ORD976,2021-11-01 00:00:00,George Harris,East,Consumer,Sofa,Furniture,592,130.24,22.0,2021,2021-11
+ORD996,2021-11-01 00:00:00,Fiona Gallagher,South,Home Office,Sofa,Furniture,59,16.52,28.0,2021,2021-11
+ORD1104,2021-11-01 00:00:00,Mike Allen,West,Consumer,Laptop,Technology,1238,99.04,8.0,2021,2021-11
+ORD292,2021-11-02 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,458,82.44,18.0,2021,2021-11
+ORD447,2021-11-04 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,512,122.88,24.0,2021,2021-11
+ORD1107,2021-11-04 00:00:00,Oscar King,East,Corporate,Monitor,Technology,1585,475.5,30.0,2021,2021-11
+ORD397,2021-11-06 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,103,25.75,25.0,2021,2021-11
+ORD279,2021-11-08 00:00:00,Evan Davis,North,Corporate,Smartphone,Technology,725,116.0,16.0,2021,2021-11
+ORD371,2021-11-09 00:00:00,Mike Allen,West,Consumer,Office Chair,Furniture,1561,437.08,28.0,2021,2021-11
+ORD1180,2021-11-11 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,1706,204.72,12.0,2021,2021-11
+ORD509,2021-11-13 00:00:00,Laura Hall,East,Corporate,Sofa,Furniture,1775,372.75,21.0,2021,2021-11
+ORD817,2021-11-13 00:00:00,Laura Hall,East,Corporate,Sofa,Furniture,1333,226.61,17.0,2021,2021-11
+ORD1143,2021-11-13 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,102,33.66,33.0,2021,2021-11
+ORD1155,2021-11-15 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,846,194.58,23.0,2021,2021-11
+ORD922,2021-11-16 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,268,48.24,18.0,2021,2021-11
+ORD28,2021-11-17 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,1588,476.4,30.0,2021,2021-11
+ORD313,2021-11-17 00:00:00,Kevin White,South,Consumer,Monitor,Technology,779,124.64,16.0,2021,2021-11
+ORD1022,2021-11-17 00:00:00,Fiona Gallagher,South,Home Office,Office Chair,Furniture,1164,174.6,15.0,2021,2021-11
+ORD830,2021-11-19 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,1925,404.25,21.0,2021,2021-11
+ORD789,2021-11-21 00:00:00,Nina Scott,North,Home Office,Laptop,Technology,211,25.32,12.0,2021,2021-11
+ORD323,2021-11-23 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,191,64.94,34.0,2021,2021-11
+ORD612,2021-11-23 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,752,67.68,9.0,2021,2021-11
+ORD966,2021-11-25 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,131,31.44,24.0,2021,2021-11
+ORD129,2021-12-01 00:00:00,Fiona Gallagher,South,Home Office,Sofa,Furniture,1481,177.72,12.0,2021,2021-12
+ORD282,2021-12-02 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,674,33.7,5.0,2021,2021-12
+ORD752,2021-12-05 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,1369,95.83,7.0,2021,2021-12
+ORD594,2021-12-06 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,1403,224.48,16.0,2021,2021-12
+ORD518,2021-12-07 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,713,206.77,29.0,2021,2021-12
+ORD810,2021-12-07 00:00:00,Nina Scott,North,Home Office,Binders,Office Supplies,123,33.21,27.0,2021,2021-12
+ORD958,2021-12-07 00:00:00,Fiona Gallagher,South,Home Office,Pens,Office Supplies,967,174.06,18.0,2021,2021-12
+ORD138,2021-12-09 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,1299,415.68,32.0,2021,2021-12
+ORD1066,2021-12-11 00:00:00,Mike Allen,West,Consumer,Printer Paper,Office Supplies,1446,303.66,21.0,2021,2021-12
+ORD574,2021-12-17 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,195,17.55,9.0,2021,2021-12
+ORD821,2021-12-17 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,1495,209.3,14.0,2021,2021-12
+ORD770,2021-12-20 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,991,257.66,26.0,2021,2021-12
+ORD776,2021-12-21 00:00:00,Hannah Martin,West,Corporate,Monitor,Technology,971,252.46,26.0,2021,2021-12
+ORD113,2021-12-22 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,967,154.72,16.0,2021,2021-12
+ORD310,2021-12-22 00:00:00,Kevin White,South,Consumer,Binders,Office Supplies,1947,564.63,29.0,2021,2021-12
+ORD646,2021-12-22 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,702,231.66,33.0,2021,2021-12
+ORD1100,2021-12-22 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,1922,576.6,30.0,2021,2021-12
+ORD510,2021-12-24 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,1932,270.48,14.0,2021,2021-12
+ORD665,2021-12-26 00:00:00,Nina Scott,North,Home Office,Binders,Office Supplies,1360,122.4,9.0,2021,2021-12
+ORD564,2021-12-28 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,1494,119.52,8.0,2021,2021-12
+ORD1073,2021-12-28 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,67,22.78,34.0,2021,2021-12
+ORD54,2021-12-29 00:00:00,Hannah Martin,West,Corporate,Tablet,Technology,951,256.77,27.0,2021,2021-12
+ORD635,2021-12-29 00:00:00,Evan Davis,North,Corporate,Office Chair,Furniture,249,39.84,16.0,2021,2021-12
+ORD330,2021-12-30 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,1274,203.84,16.0,2021,2021-12
+ORD308,2021-12-31 00:00:00,Nina Scott,North,Home Office,Pens,Office Supplies,490,112.7,23.0,2021,2021-12
+ORD236,2022-01-02 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,1514,499.62,33.0,2022,2022-01
+ORD1177,2022-01-03 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,719,150.99,21.0,2022,2022-01
+ORD241,2022-01-04 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,970,155.2,16.0,2022,2022-01
+ORD344,2022-01-04 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,1421,156.31,11.0,2022,2022-01
+ORD742,2022-01-05 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,725,123.25,17.0,2022,2022-01
+ORD869,2022-01-05 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,1006,211.26,21.0,2022,2022-01
+ORD762,2022-01-10 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,1324,344.24,26.0,2022,2022-01
+ORD81,2022-01-11 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,572,74.36,13.0,2022,2022-01
+ORD102,2022-01-11 00:00:00,Evan Davis,North,Corporate,Pens,Office Supplies,1324,317.76,24.0,2022,2022-01
+ORD975,2022-01-12 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,247,56.81,23.0,2022,2022-01
+ORD917,2022-01-13 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,90,10.8,12.0,2022,2022-01
+ORD544,2022-01-14 00:00:00,Bob Jones,South,Corporate,Pens,Office Supplies,1665,99.9,6.0,2022,2022-01
+ORD1027,2022-01-14 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,1949,331.33,17.0,2022,2022-01
+ORD38,2022-01-15 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,643,109.31,17.0,2022,2022-01
+ORD729,2022-01-15 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,260,33.8,13.0,2022,2022-01
+ORD601,2022-01-17 00:00:00,Hannah Martin,West,Corporate,Printer Paper,Office Supplies,1074,343.68,32.0,2022,2022-01
+ORD663,2022-01-17 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,1168,245.28,21.0,2022,2022-01
+ORD466,2022-01-19 00:00:00,Nina Scott,North,Home Office,Pens,Office Supplies,362,83.26,23.0,2022,2022-01
+ORD739,2022-01-20 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,1320,224.4,17.0,2022,2022-01
+ORD467,2022-01-21 00:00:00,Laura Hall,East,Corporate,Printer Paper,Office Supplies,1803,252.42,14.0,2022,2022-01
+ORD740,2022-01-21 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,909,90.9,10.0,2022,2022-01
+ORD904,2022-01-21 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,935,56.1,6.0,2022,2022-01
+ORD364,2022-01-24 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,758,219.82,29.0,2022,2022-01
+ORD1132,2022-01-24 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,469,98.49,21.0,2022,2022-01
+ORD964,2022-01-26 00:00:00,Charlie Brown,East,Home Office,Smartphone,Technology,1428,228.48,16.0,2022,2022-01
+ORD699,2022-01-27 00:00:00,Mike Allen,West,Consumer,Monitor,Technology,713,135.47,19.0,2022,2022-01
+ORD746,2022-01-28 00:00:00,Charlie Brown,East,Home Office,Tablet,Technology,1776,248.64,14.0,2022,2022-01
+ORD548,2022-01-31 00:00:00,George Harris,East,Consumer,Monitor,Technology,735,161.7,22.0,2022,2022-01
+ORD673,2022-02-07 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1638,81.9,5.0,2022,2022-02
+ORD883,2022-02-07 00:00:00,Bob Jones,South,Corporate,Binders,Office Supplies,1285,282.7,22.0,2022,2022-02
+ORD117,2022-02-08 00:00:00,Ian Clark,North,Consumer,Standing Desk,Furniture,1360,149.6,11.0,2022,2022-02
+ORD192,2022-02-08 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,1643,410.75,25.0,2022,2022-02
+ORD925,2022-02-08 00:00:00,Julia Adams,West,Home Office,Printer Paper,Office Supplies,1958,587.4,30.0,2022,2022-02
+ORD990,2022-02-10 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,1852,148.16,8.0,2022,2022-02
+ORD383,2022-02-16 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,1429,100.03,7.0,2022,2022-02
+ORD1134,2022-02-17 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,845,118.3,14.0,2022,2022-02
+ORD97,2022-02-18 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,1411,451.52,32.0,2022,2022-02
+ORD720,2022-02-18 00:00:00,Evan Davis,North,Corporate,Office Chair,Furniture,1122,112.2,10.0,2022,2022-02
+ORD287,2022-02-20 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,358,53.7,15.0,2022,2022-02
+ORD375,2022-02-20 00:00:00,Diana Prince,West,Consumer,Office Chair,Furniture,1783,196.13,11.0,2022,2022-02
+ORD914,2022-02-20 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,219,21.9,10.0,2022,2022-02
+ORD858,2022-02-22 00:00:00,Bob Jones,South,Corporate,Tablet,Technology,154,23.1,15.0,2022,2022-02
+ORD485,2022-02-23 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,922,248.94,27.0,2022,2022-02
+ORD538,2022-02-23 00:00:00,Diana Prince,West,Consumer,Sofa,Furniture,1391,278.2,20.0,2022,2022-02
+ORD1041,2022-02-23 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,1247,99.76,8.0,2022,2022-02
+ORD1156,2022-02-23 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,1844,239.72,13.0,2022,2022-02
+ORD931,2022-02-24 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,1373,123.57,9.0,2022,2022-02
+ORD593,2022-02-25 00:00:00,Bob Jones,South,Corporate,Pens,Office Supplies,1856,464.0,25.0,2022,2022-02
+ORD258,2022-02-26 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,669,40.14,6.0,2022,2022-02
+ORD439,2022-02-26 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,876,175.2,20.0,2022,2022-02
+ORD452,2022-02-26 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,1135,56.75,5.0,2022,2022-02
+ORD935,2022-02-27 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,52,15.08,29.0,2022,2022-02
+ORD936,2022-03-01 00:00:00,George Harris,East,Consumer,Tablet,Technology,913,118.69,13.0,2022,2022-03
+ORD949,2022-03-01 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,461,87.59,19.0,2022,2022-03
+ORD939,2022-03-02 00:00:00,Kevin White,South,Consumer,Binders,Office Supplies,1739,573.87,33.0,2022,2022-03
+ORD678,2022-03-03 00:00:00,Oscar King,East,Corporate,Sofa,Furniture,614,171.92,28.0,2022,2022-03
+ORD392,2022-03-06 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,339,88.14,26.0,2022,2022-03
+ORD1036,2022-03-06 00:00:00,Hannah Martin,West,Corporate,Monitor,Technology,563,67.56,12.0,2022,2022-03
+ORD722,2022-03-07 00:00:00,Kevin White,South,Consumer,Laptop,Technology,1818,236.34,13.0,2022,2022-03
+ORD943,2022-03-07 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1751,140.08,8.0,2022,2022-03
+ORD686,2022-03-09 00:00:00,Evan Davis,North,Corporate,Office Chair,Furniture,596,89.4,15.0,2022,2022-03
+ORD328,2022-03-20 00:00:00,Ian Clark,North,Consumer,Tablet,Technology,1814,399.08,22.0,2022,2022-03
+ORD930,2022-03-21 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,777,77.7,10.0,2022,2022-03
+ORD137,2022-03-23 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,250,80.0,32.0,2022,2022-03
+ORD680,2022-03-26 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,336,94.08,28.0,2022,2022-03
+ORD1076,2022-03-26 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,1621,194.52,12.0,2022,2022-03
+ORD534,2022-03-27 00:00:00,Nina Scott,North,Home Office,Laptop,Technology,548,158.92,29.0,2022,2022-03
+ORD316,2022-03-29 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,1409,281.8,20.0,2022,2022-03
+ORD75,2022-03-30 00:00:00,Nina Scott,North,Home Office,Office Chair,Furniture,513,138.51,27.0,2022,2022-03
+ORD242,2022-03-30 00:00:00,Hannah Martin,West,Corporate,Tablet,Technology,766,183.84,24.0,2022,2022-03
+ORD352,2022-03-30 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,914,173.66,19.0,2022,2022-03
+ORD181,2022-04-01 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,499,99.8,20.0,2022,2022-04
+ORD585,2022-04-01 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,1568,517.44,33.0,2022,2022-04
+ORD355,2022-04-03 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,1414,282.8,20.0,2022,2022-04
+ORD823,2022-04-05 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,317,95.1,30.0,2022,2022-04
+ORD1048,2022-04-09 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,1556,124.48,8.0,2022,2022-04
+ORD571,2022-04-12 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,1218,182.7,15.0,2022,2022-04
+ORD780,2022-04-15 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,549,148.23,27.0,2022,2022-04
+ORD923,2022-04-15 00:00:00,Laura Hall,East,Corporate,Binders,Office Supplies,51,16.83,33.0,2022,2022-04
+ORD234,2022-04-16 00:00:00,Laura Hall,East,Corporate,Standing Desk,Furniture,1243,62.15,5.0,2022,2022-04
+ORD13,2022-04-17 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,236,44.84,19.0,2022,2022-04
+ORD445,2022-04-20 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,1039,197.41,19.0,2022,2022-04
+ORD145,2022-04-21 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,864,120.96,14.0,2022,2022-04
+ORD243,2022-04-21 00:00:00,Alice Smith,North,Consumer,Tablet,Technology,425,89.25,21.0,2022,2022-04
+ORD993,2022-04-23 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,236,80.24,34.0,2022,2022-04
+ORD511,2022-04-25 00:00:00,Oscar King,East,Corporate,Monitor,Technology,317,60.23,19.0,2022,2022-04
+ORD562,2022-04-26 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,695,62.55,9.0,2022,2022-04
+ORD892,2022-04-26 00:00:00,Kevin White,South,Consumer,Monitor,Technology,593,41.51,7.0,2022,2022-04
+ORD1193,2022-04-27 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,855,42.75,5.0,2022,2022-04
+ORD454,2022-04-30 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,1963,392.6,20.0,2022,2022-04
+ORD487,2022-05-03 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,71,14.2,20.0,2022,2022-05
+ORD683,2022-05-03 00:00:00,Laura Hall,East,Corporate,Monitor,Technology,353,49.42,14.0,2022,2022-05
+ORD342,2022-05-04 00:00:00,Ian Clark,North,Consumer,Printer Paper,Office Supplies,1754,298.18,17.0,2022,2022-05
+ORD359,2022-05-06 00:00:00,Nina Scott,North,Home Office,Pens,Office Supplies,1890,642.6,34.0,2022,2022-05
+ORD748,2022-05-06 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,1385,69.25,5.0,2022,2022-05
+ORD582,2022-05-10 00:00:00,Bob Jones,South,Corporate,Tablet,Technology,909,54.54,6.0,2022,2022-05
+ORD1120,2022-05-16 00:00:00,Charlie Brown,East,Home Office,Monitor,Technology,744,89.28,12.0,2022,2022-05
+ORD1147,2022-05-16 00:00:00,Nina Scott,North,Home Office,Office Chair,Furniture,1020,173.4,17.0,2022,2022-05
+ORD1054,2022-05-17 00:00:00,George Harris,East,Consumer,Sofa,Furniture,170,47.6,28.0,2022,2022-05
+ORD150,2022-05-18 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,220,44.0,20.0,2022,2022-05
+ORD539,2022-05-18 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,538,161.4,30.0,2022,2022-05
+ORD200,2022-05-19 00:00:00,Hannah Martin,West,Corporate,Smartphone,Technology,1615,242.25,15.0,2022,2022-05
+ORD1154,2022-05-19 00:00:00,Kevin White,South,Consumer,Tablet,Technology,1221,183.15,15.0,2022,2022-05
+ORD884,2022-05-25 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,289,54.91,19.0,2022,2022-05
+ORD99,2022-05-27 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,311,68.42,22.0,2022,2022-05
+ORD286,2022-05-28 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,312,34.32,11.0,2022,2022-05
+ORD522,2022-05-28 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,1722,275.52,16.0,2022,2022-05
+ORD1069,2022-05-28 00:00:00,Alice Smith,North,Consumer,Monitor,Technology,1105,309.4,28.0,2022,2022-05
+ORD954,2022-05-29 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,608,54.72,9.0,2022,2022-05
+ORD49,2022-05-30 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,1903,323.51,17.0,2022,2022-05
+ORD1137,2022-05-31 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,549,43.92,8.0,2022,2022-05
+ORD1195,2022-06-02 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,392,133.28,34.0,2022,2022-06
+ORD246,2022-06-05 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,647,129.4,20.0,2022,2022-06
+ORD1148,2022-06-05 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1795,430.8,24.0,2022,2022-06
+ORD191,2022-06-11 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,170,23.8,14.0,2022,2022-06
+ORD304,2022-06-13 00:00:00,Alice Smith,North,Consumer,Monitor,Technology,1518,151.8,10.0,2022,2022-06
+ORD940,2022-06-17 00:00:00,Laura Hall,East,Corporate,Printer Paper,Office Supplies,906,163.08,18.0,2022,2022-06
+ORD1065,2022-06-18 00:00:00,Oscar King,East,Corporate,Pens,Office Supplies,1183,307.58,26.0,2022,2022-06
+ORD475,2022-06-19 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,1491,208.74,14.0,2022,2022-06
+ORD1175,2022-06-19 00:00:00,Kevin White,South,Consumer,Standing Desk,Furniture,830,49.8,6.0,2022,2022-06
+ORD428,2022-06-22 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,864,241.92,28.0,2022,2022-06
+ORD913,2022-06-22 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,136,19.04,14.0,2022,2022-06
+ORD520,2022-06-24 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,239,64.53,27.0,2022,2022-06
+ORD1013,2022-06-24 00:00:00,George Harris,East,Consumer,Tablet,Technology,177,38.94,22.0,2022,2022-06
+ORD263,2022-06-27 00:00:00,George Harris,East,Consumer,Tablet,Technology,1300,182.0,14.0,2022,2022-06
+ORD321,2022-06-28 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1771,141.68,8.0,2022,2022-06
+ORD369,2022-06-28 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,1197,323.19,27.0,2022,2022-06
+ORD434,2022-06-29 00:00:00,Ian Clark,North,Consumer,Sofa,Furniture,1210,60.5,5.0,2022,2022-06
+ORD707,2022-06-30 00:00:00,Diana Prince,West,Consumer,Printer Paper,Office Supplies,1228,135.08,11.0,2022,2022-06
+ORD317,2022-07-02 00:00:00,Kevin White,South,Consumer,Binders,Office Supplies,101,6.06,6.0,2022,2022-07
+ORD253,2022-07-04 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,1725,586.5,34.0,2022,2022-07
+ORD365,2022-07-04 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,1691,101.46,6.0,2022,2022-07
+ORD727,2022-07-04 00:00:00,Charlie Brown,East,Home Office,Laptop,Technology,993,188.67,19.0,2022,2022-07
+ORD93,2022-07-07 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,724,79.64,11.0,2022,2022-07
+ORD490,2022-07-07 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,551,137.75,25.0,2022,2022-07
+ORD499,2022-07-08 00:00:00,Hannah Martin,West,Corporate,Printer Paper,Office Supplies,1963,196.3,10.0,2022,2022-07
+ORD1130,2022-07-11 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,1900,494.0,26.0,2022,2022-07
+ORD215,2022-07-12 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,800,56.0,7.0,2022,2022-07
+ORD343,2022-07-13 00:00:00,Kevin White,South,Consumer,Monitor,Technology,1798,413.54,23.0,2022,2022-07
+ORD519,2022-07-13 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,1343,107.44,8.0,2022,2022-07
+ORD410,2022-07-15 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,574,114.8,20.0,2022,2022-07
+ORD900,2022-07-16 00:00:00,Kevin White,South,Consumer,Standing Desk,Furniture,790,39.5,5.0,2022,2022-07
+ORD163,2022-07-17 00:00:00,Oscar King,East,Corporate,Tablet,Technology,61,3.66,6.0,2022,2022-07
+ORD620,2022-07-18 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,569,130.87,23.0,2022,2022-07
+ORD878,2022-07-20 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,1066,149.24,14.0,2022,2022-07
+ORD968,2022-07-20 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,1813,416.99,23.0,2022,2022-07
+ORD921,2022-07-22 00:00:00,Kevin White,South,Consumer,Binders,Office Supplies,102,34.68,34.0,2022,2022-07
+ORD1140,2022-07-22 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,422,29.54,7.0,2022,2022-07
+ORD512,2022-07-23 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1162,174.3,15.0,2022,2022-07
+ORD1098,2022-07-25 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,641,57.69,9.0,2022,2022-07
+ORD910,2022-07-26 00:00:00,Hannah Martin,West,Corporate,Tablet,Technology,460,23.0,5.0,2022,2022-07
+ORD366,2022-07-27 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,1415,297.15,21.0,2022,2022-07
+ORD162,2022-07-28 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,272,84.32,31.0,2022,2022-07
+ORD580,2022-07-29 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,791,63.28,8.0,2022,2022-07
+ORD1002,2022-07-29 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,1947,467.28,24.0,2022,2022-07
+ORD6,2022-08-01 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,114,11.4,10.0,2022,2022-08
+ORD71,2022-08-03 00:00:00,Diana Prince,West,Consumer,Sofa,Furniture,1821,509.88,28.0,2022,2022-08
+ORD285,2022-08-03 00:00:00,Nina Scott,North,Home Office,Office Chair,Furniture,912,45.6,5.0,2022,2022-08
+ORD501,2022-08-03 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,1217,158.21,13.0,2022,2022-08
+ORD737,2022-08-03 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,579,115.8,20.0,2022,2022-08
+ORD1171,2022-08-04 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,159,11.13,7.0,2022,2022-08
+ORD472,2022-08-06 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,1384,415.2,30.0,2022,2022-08
+ORD1111,2022-08-07 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1719,498.51,29.0,2022,2022-08
+ORD224,2022-08-09 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,1818,327.24,18.0,2022,2022-08
+ORD771,2022-08-09 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,755,181.2,24.0,2022,2022-08
+ORD959,2022-08-12 00:00:00,Fiona Gallagher,South,Home Office,Pens,Office Supplies,387,131.58,34.0,2022,2022-08
+ORD604,2022-08-13 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,1681,336.2,20.0,2022,2022-08
+ORD1190,2022-08-16 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,1949,506.74,26.0,2022,2022-08
+ORD67,2022-08-18 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,660,165.0,25.0,2022,2022-08
+ORD442,2022-08-19 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,1082,335.42,31.0,2022,2022-08
+ORD248,2022-08-20 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,1529,321.09,21.0,2022,2022-08
+ORD1170,2022-08-20 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,1870,561.0,30.0,2022,2022-08
+ORD240,2022-08-22 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,900,207.0,23.0,2022,2022-08
+ORD714,2022-08-27 00:00:00,Oscar King,East,Corporate,Sofa,Furniture,546,169.26,31.0,2022,2022-08
+ORD890,2022-08-27 00:00:00,Diana Prince,West,Consumer,Printer Paper,Office Supplies,1030,123.6,12.0,2022,2022-08
+ORD448,2022-08-28 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,173,10.38,6.0,2022,2022-08
+ORD173,2022-08-29 00:00:00,Charlie Brown,East,Home Office,Printer Paper,Office Supplies,1011,293.19,29.0,2022,2022-08
+ORD464,2022-08-29 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,1549,170.39,11.0,2022,2022-08
+ORD76,2022-08-30 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,1481,459.11,31.0,2022,2022-08
+ORD824,2022-08-30 00:00:00,Kevin White,South,Consumer,Binders,Office Supplies,1558,124.64,8.0,2022,2022-08
+ORD384,2022-09-01 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,241,16.87,7.0,2022,2022-09
+ORD429,2022-09-04 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,1513,226.95,15.0,2022,2022-09
+ORD149,2022-09-05 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,310,62.0,20.0,2022,2022-09
+ORD358,2022-09-08 00:00:00,Ian Clark,North,Consumer,Printer Paper,Office Supplies,795,214.65,27.0,2022,2022-09
+ORD792,2022-09-08 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,1122,56.1,5.0,2022,2022-09
+ORD836,2022-09-09 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,1599,255.84,16.0,2022,2022-09
+ORD1129,2022-09-11 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,984,226.32,23.0,2022,2022-09
+ORD39,2022-09-12 00:00:00,Charlie Brown,East,Home Office,Tablet,Technology,972,165.24,17.0,2022,2022-09
+ORD294,2022-09-12 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,1423,256.14,18.0,2022,2022-09
+ORD486,2022-09-13 00:00:00,Hannah Martin,West,Corporate,Sofa,Furniture,1968,610.08,31.0,2022,2022-09
+ORD16,2022-09-17 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,541,183.94,34.0,2022,2022-09
+ORD194,2022-09-17 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,578,57.8,10.0,2022,2022-09
+ORD675,2022-09-17 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,702,224.64,32.0,2022,2022-09
+ORD834,2022-09-17 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,952,247.52,26.0,2022,2022-09
+ORD339,2022-09-18 00:00:00,Hannah Martin,West,Corporate,Monitor,Technology,472,47.2,10.0,2022,2022-09
+ORD726,2022-09-18 00:00:00,Diana Prince,West,Consumer,Sofa,Furniture,175,24.5,14.0,2022,2022-09
+ORD1091,2022-09-18 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,996,308.76,31.0,2022,2022-09
+ORD864,2022-09-21 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,1821,291.36,16.0,2022,2022-09
+ORD844,2022-09-22 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,344,110.08,32.0,2022,2022-09
+ORD929,2022-09-22 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,1727,362.67,21.0,2022,2022-09
+ORD332,2022-09-23 00:00:00,Nina Scott,North,Home Office,Laptop,Technology,1297,324.25,25.0,2022,2022-09
+ORD712,2022-09-24 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,619,142.37,23.0,2022,2022-09
+ORD453,2022-09-28 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,53,9.01,17.0,2022,2022-09
+ORD775,2022-09-29 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,603,198.99,33.0,2022,2022-09
+ORD496,2022-09-30 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,340,27.2,8.0,2022,2022-09
+ORD524,2022-09-30 00:00:00,Evan Davis,North,Corporate,Laptop,Technology,1822,255.08,14.0,2022,2022-09
+ORD346,2022-10-02 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,1143,114.3,10.0,2022,2022-10
+ORD1,2022-10-05 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,202,58.58,29.0,2022,2022-10
+ORD19,2022-10-05 00:00:00,Julia Adams,West,Home Office,Printer Paper,Office Supplies,993,317.76,32.0,2022,2022-10
+ORD247,2022-10-05 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,284,51.12,18.0,2022,2022-10
+ORD626,2022-10-05 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,790,150.1,19.0,2022,2022-10
+ORD180,2022-10-06 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,294,17.64,6.0,2022,2022-10
+ORD897,2022-10-07 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,442,106.08,24.0,2022,2022-10
+ORD349,2022-10-08 00:00:00,Laura Hall,East,Corporate,Standing Desk,Furniture,256,56.32,22.0,2022,2022-10
+ORD424,2022-10-08 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,1656,231.84,14.0,2022,2022-10
+ORD641,2022-10-09 00:00:00,Charlie Brown,East,Home Office,Tablet,Technology,1192,405.28,34.0,2022,2022-10
+ORD177,2022-10-12 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,1598,223.72,14.0,2022,2022-10
+ORD1136,2022-10-14 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,1153,115.3,10.0,2022,2022-10
+ORD311,2022-10-15 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,336,114.24,34.0,2022,2022-10
+ORD403,2022-10-15 00:00:00,Charlie Brown,East,Home Office,Printer Paper,Office Supplies,359,46.67,13.0,2022,2022-10
+ORD1046,2022-10-26 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,1284,346.68,27.0,2022,2022-10
+ORD1063,2022-10-26 00:00:00,Julia Adams,West,Home Office,Monitor,Technology,761,114.15,15.0,2022,2022-10
+ORD765,2022-10-27 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,1039,103.9,10.0,2022,2022-10
+ORD40,2022-10-28 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,847,245.63,29.0,2022,2022-10
+ORD551,2022-10-28 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,654,143.88,22.0,2022,2022-10
+ORD1086,2022-10-28 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,194,46.56,24.0,2022,2022-10
+ORD567,2022-10-29 00:00:00,Oscar King,East,Corporate,Laptop,Technology,590,88.5,15.0,2022,2022-10
+ORD1087,2022-10-29 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,423,80.37,19.0,2022,2022-10
+ORD391,2022-10-30 00:00:00,Ian Clark,North,Consumer,Standing Desk,Furniture,73,10.22,14.0,2022,2022-10
+ORD1035,2022-10-30 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,1659,447.93,27.0,2022,2022-10
+ORD373,2022-11-01 00:00:00,Mike Allen,West,Consumer,Printer Paper,Office Supplies,436,87.2,20.0,2022,2022-11
+ORD463,2022-11-01 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,931,55.86,6.0,2022,2022-11
+ORD315,2022-11-03 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,309,24.72,8.0,2022,2022-11
+ORD116,2022-11-04 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,785,259.05,33.0,2022,2022-11
+ORD329,2022-11-04 00:00:00,Bob Jones,South,Corporate,Pens,Office Supplies,1995,638.4,32.0,2022,2022-11
+ORD941,2022-11-06 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,493,118.32,24.0,2022,2022-11
+ORD218,2022-11-09 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,1455,160.05,11.0,2022,2022-11
+ORD689,2022-11-09 00:00:00,Charlie Brown,East,Home Office,Tablet,Technology,1056,105.6,10.0,2022,2022-11
+ORD20,2022-11-12 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,982,157.12,16.0,2022,2022-11
+ORD1037,2022-11-12 00:00:00,Oscar King,East,Corporate,Printer Paper,Office Supplies,1794,538.2,30.0,2022,2022-11
+ORD1197,2022-11-12 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,1425,185.25,13.0,2022,2022-11
+ORD773,2022-11-15 00:00:00,Ian Clark,North,Consumer,Tablet,Technology,233,32.62,14.0,2022,2022-11
+ORD701,2022-11-17 00:00:00,Bob Jones,South,Corporate,Tablet,Technology,123,36.9,30.0,2022,2022-11
+ORD45,2022-11-19 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,1275,306.0,24.0,2022,2022-11
+ORD717,2022-11-19 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,128,15.36,12.0,2022,2022-11
+ORD436,2022-11-21 00:00:00,Oscar King,East,Corporate,Monitor,Technology,1932,154.56,8.0,2022,2022-11
+ORD456,2022-11-21 00:00:00,Mike Allen,West,Consumer,Monitor,Technology,853,68.24,8.0,2022,2022-11
+ORD1151,2022-11-21 00:00:00,Evan Davis,North,Corporate,Smartphone,Technology,288,97.92,34.0,2022,2022-11
+ORD1122,2022-11-24 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1447,274.93,19.0,2022,2022-11
+ORD979,2022-11-26 00:00:00,George Harris,East,Consumer,Tablet,Technology,483,67.62,14.0,2022,2022-11
+ORD1029,2022-11-26 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,886,248.08,28.0,2022,2022-11
+ORD1085,2022-11-26 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,1044,114.84,11.0,2022,2022-11
+ORD77,2022-11-27 00:00:00,Charlie Brown,East,Home Office,Pens,Office Supplies,839,285.26,34.0,2022,2022-11
+ORD873,2022-11-29 00:00:00,Julia Adams,West,Home Office,Monitor,Technology,1289,103.12,8.0,2022,2022-11
+ORD889,2022-11-29 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,584,163.52,28.0,2022,2022-11
+ORD565,2022-12-01 00:00:00,Mike Allen,West,Consumer,Printer Paper,Office Supplies,726,43.56,6.0,2022,2022-12
+ORD32,2022-12-02 00:00:00,Laura Hall,East,Corporate,Sofa,Furniture,1249,174.86,14.0,2022,2022-12
+ORD175,2022-12-03 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,265,45.05,17.0,2022,2022-12
+ORD50,2022-12-05 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,602,102.34,17.0,2022,2022-12
+ORD1019,2022-12-05 00:00:00,Kevin White,South,Consumer,Standing Desk,Furniture,1794,161.46,9.0,2022,2022-12
+ORD1181,2022-12-05 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,198,23.76,12.0,2022,2022-12
+ORD232,2022-12-06 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,328,45.92,14.0,2022,2022-12
+ORD492,2022-12-06 00:00:00,George Harris,East,Consumer,Smartphone,Technology,707,120.19,17.0,2022,2022-12
+ORD978,2022-12-06 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,66,12.54,19.0,2022,2022-12
+ORD30,2022-12-07 00:00:00,Diana Prince,West,Consumer,Office Chair,Furniture,1365,327.6,24.0,2022,2022-12
+ORD90,2022-12-07 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,822,213.72,26.0,2022,2022-12
+ORD590,2022-12-07 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1849,480.74,26.0,2022,2022-12
+ORD426,2022-12-09 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,245,78.4,32.0,2022,2022-12
+ORD1152,2022-12-12 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,534,42.72,8.0,2022,2022-12
+ORD577,2022-12-13 00:00:00,Nina Scott,North,Home Office,Laptop,Technology,1318,158.16,12.0,2022,2022-12
+ORD575,2022-12-15 00:00:00,Oscar King,East,Corporate,Printer Paper,Office Supplies,794,71.46,9.0,2022,2022-12
+ORD879,2022-12-15 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,217,65.1,30.0,2022,2022-12
+ORD1126,2022-12-15 00:00:00,Evan Davis,North,Corporate,Laptop,Technology,1930,405.3,21.0,2022,2022-12
+ORD508,2022-12-18 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,69,21.39,31.0,2022,2022-12
+ORD905,2022-12-18 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,1683,218.79,13.0,2022,2022-12
+ORD1042,2022-12-20 00:00:00,Laura Hall,East,Corporate,Monitor,Technology,1201,348.29,29.0,2022,2022-12
+ORD1025,2022-12-22 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,130,24.7,19.0,2022,2022-12
+ORD303,2022-12-23 00:00:00,Oscar King,East,Corporate,Laptop,Technology,502,110.44,22.0,2022,2022-12
+ORD947,2022-12-23 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,62,13.64,22.0,2022,2022-12
+ORD178,2022-12-24 00:00:00,Bob Jones,South,Corporate,Standing Desk,Furniture,1174,363.94,31.0,2022,2022-12
+ORD489,2022-12-24 00:00:00,Mike Allen,West,Consumer,Smartphone,Technology,881,114.53,13.0,2022,2022-12
+ORD302,2022-12-25 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,269,32.28,12.0,2022,2022-12
+ORD644,2022-12-27 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,151,10.57,7.0,2022,2022-12
+ORD1185,2022-12-27 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,102,6.12,6.0,2022,2022-12
+ORD185,2022-12-28 00:00:00,Alice Smith,North,Consumer,Pens,Office Supplies,836,142.12,17.0,2022,2022-12
+ORD969,2022-12-30 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,1826,383.46,21.0,2022,2022-12
+ORD521,2023-01-01 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1398,195.72,14.0,2023,2023-01
+ORD846,2023-01-01 00:00:00,Julia Adams,West,Home Office,Monitor,Technology,1921,595.51,31.0,2023,2023-01
+ORD300,2023-01-03 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,698,69.8,10.0,2023,2023-01
+ORD55,2023-01-04 00:00:00,Ian Clark,North,Consumer,Sofa,Furniture,451,117.26,26.0,2023,2023-01
+ORD1006,2023-01-05 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,1432,458.24,32.0,2023,2023-01
+ORD901,2023-01-07 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,1843,331.74,18.0,2023,2023-01
+ORD875,2023-01-10 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,675,209.25,31.0,2023,2023-01
+ORD1051,2023-01-12 00:00:00,Alice Smith,North,Consumer,Sofa,Furniture,1784,499.52,28.0,2023,2023-01
+ORD636,2023-01-13 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,1801,126.07,7.0,2023,2023-01
+ORD1003,2023-01-13 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,877,43.85,5.0,2023,2023-01
+ORD336,2023-01-16 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,341,92.07,27.0,2023,2023-01
+ORD790,2023-01-17 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,1886,414.92,22.0,2023,2023-01
+ORD802,2023-01-18 00:00:00,Charlie Brown,East,Home Office,Tablet,Technology,1000,210.0,21.0,2023,2023-01
+ORD1141,2023-01-18 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,1258,188.7,15.0,2023,2023-01
+ORD853,2023-01-20 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,881,281.92,32.0,2023,2023-01
+ORD630,2023-01-21 00:00:00,Fiona Gallagher,South,Home Office,Pens,Office Supplies,280,53.2,19.0,2023,2023-01
+ORD1099,2023-01-21 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,212,69.96,33.0,2023,2023-01
+ORD760,2023-01-23 00:00:00,Nina Scott,North,Home Office,Printer Paper,Office Supplies,904,135.6,15.0,2023,2023-01
+ORD256,2023-01-24 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,1686,522.66,31.0,2023,2023-01
+ORD62,2023-01-27 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,804,80.4,10.0,2023,2023-01
+ORD833,2023-01-27 00:00:00,Julia Adams,West,Home Office,Printer Paper,Office Supplies,1557,529.38,34.0,2023,2023-01
+ORD82,2023-01-29 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,380,30.4,8.0,2023,2023-01
+ORD395,2023-01-29 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,495,59.4,12.0,2023,2023-01
+ORD783,2023-01-30 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,1838,606.54,33.0,2023,2023-01
+ORD971,2023-01-31 00:00:00,Ian Clark,North,Consumer,Laptop,Technology,1956,449.88,23.0,2023,2023-01
+ORD606,2023-02-01 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,965,135.1,14.0,2023,2023-02
+ORD324,2023-02-02 00:00:00,Diana Prince,West,Consumer,Monitor,Technology,699,223.68,32.0,2023,2023-02
+ORD573,2023-02-04 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1042,187.56,18.0,2023,2023-02
+ORD449,2023-02-06 00:00:00,Mike Allen,West,Consumer,Laptop,Technology,1886,132.02,7.0,2023,2023-02
+ORD176,2023-02-08 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,1065,266.25,25.0,2023,2023-02
+ORD421,2023-02-09 00:00:00,Laura Hall,East,Corporate,Binders,Office Supplies,1723,447.98,26.0,2023,2023-02
+ORD461,2023-02-09 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,1526,228.9,15.0,2023,2023-02
+ORD894,2023-02-09 00:00:00,Nina Scott,North,Home Office,Sofa,Furniture,918,201.96,22.0,2023,2023-02
+ORD652,2023-02-10 00:00:00,Diana Prince,West,Consumer,Office Chair,Furniture,306,58.14,19.0,2023,2023-02
+ORD1118,2023-02-10 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,1912,401.52,21.0,2023,2023-02
+ORD514,2023-02-11 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,1531,199.03,13.0,2023,2023-02
+ORD1081,2023-02-11 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,1545,77.25,5.0,2023,2023-02
+ORD133,2023-02-13 00:00:00,Evan Davis,North,Corporate,Pens,Office Supplies,1860,502.2,27.0,2023,2023-02
+ORD542,2023-02-13 00:00:00,George Harris,East,Consumer,Printer Paper,Office Supplies,683,47.81,7.0,2023,2023-02
+ORD1060,2023-02-13 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1756,403.88,23.0,2023,2023-02
+ORD625,2023-02-14 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,629,188.7,30.0,2023,2023-02
+ORD237,2023-02-15 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,313,21.91,7.0,2023,2023-02
+ORD513,2023-02-18 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,600,168.0,28.0,2023,2023-02
+ORD621,2023-02-18 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,1325,145.75,11.0,2023,2023-02
+ORD926,2023-02-19 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,1677,268.32,16.0,2023,2023-02
+ORD118,2023-02-22 00:00:00,Evan Davis,North,Corporate,Binders,Office Supplies,951,114.12,12.0,2023,2023-02
+ORD840,2023-02-24 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,1814,272.1,15.0,2023,2023-02
+ORD478,2023-02-26 00:00:00,George Harris,East,Consumer,Smartphone,Technology,1127,281.75,25.0,2023,2023-02
+ORD731,2023-02-26 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,425,72.25,17.0,2023,2023-02
+ORD852,2023-02-26 00:00:00,Hannah Martin,West,Corporate,Sofa,Furniture,1528,412.56,27.0,2023,2023-02
+ORD1144,2023-02-26 00:00:00,Nina Scott,North,Home Office,Sofa,Furniture,170,11.9,7.0,2023,2023-02
+ORD704,2023-02-28 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,1054,358.36,34.0,2023,2023-02
+ORD725,2023-02-28 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,1483,88.98,6.0,2023,2023-02
+ORD1176,2023-03-01 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,1376,357.76,26.0,2023,2023-03
+ORD144,2023-03-04 00:00:00,Nina Scott,North,Home Office,Sofa,Furniture,1996,259.48,13.0,2023,2023-03
+ORD928,2023-03-05 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,150,42.0,28.0,2023,2023-03
+ORD211,2023-03-06 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1413,183.69,13.0,2023,2023-03
+ORD498,2023-03-06 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,253,70.84,28.0,2023,2023-03
+ORD1008,2023-03-06 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,1808,506.24,28.0,2023,2023-03
+ORD865,2023-03-08 00:00:00,Alice Smith,North,Consumer,Laptop,Technology,163,39.12,24.0,2023,2023-03
+ORD2,2023-03-09 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,613,85.82,14.0,2023,2023-03
+ORD595,2023-03-09 00:00:00,Hannah Martin,West,Corporate,Printer Paper,Office Supplies,1207,156.91,13.0,2023,2023-03
+ORD288,2023-03-12 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,83,14.11,17.0,2023,2023-03
+ORD399,2023-03-12 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,1099,230.79,21.0,2023,2023-03
+ORD863,2023-03-12 00:00:00,Julia Adams,West,Home Office,Sofa,Furniture,358,96.66,27.0,2023,2023-03
+ORD413,2023-03-14 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,1380,207.0,15.0,2023,2023-03
+ORD108,2023-03-15 00:00:00,Bob Jones,South,Corporate,Tablet,Technology,593,100.81,17.0,2023,2023-03
+ORD415,2023-03-15 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,1800,108.0,6.0,2023,2023-03
+ORD972,2023-03-15 00:00:00,Nina Scott,North,Home Office,Binders,Office Supplies,313,78.25,25.0,2023,2023-03
+ORD210,2023-03-17 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,1594,143.46,9.0,2023,2023-03
+ORD558,2023-03-17 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,1981,118.86,6.0,2023,2023-03
+ORD198,2023-03-18 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,328,72.16,22.0,2023,2023-03
+ORD1179,2023-03-22 00:00:00,Evan Davis,North,Corporate,Standing Desk,Furniture,1310,445.4,34.0,2023,2023-03
+ORD805,2023-03-23 00:00:00,Nina Scott,North,Home Office,Standing Desk,Furniture,1810,434.4,24.0,2023,2023-03
+ORD946,2023-03-23 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,151,16.61,11.0,2023,2023-03
+ORD527,2023-03-24 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,436,122.08,28.0,2023,2023-03
+ORD125,2023-03-25 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,510,61.2,12.0,2023,2023-03
+ORD172,2023-03-25 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,189,24.57,13.0,2023,2023-03
+ORD1058,2023-03-25 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,1753,333.07,19.0,2023,2023-03
+ORD1005,2023-03-27 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,734,95.42,13.0,2023,2023-03
+ORD154,2023-03-29 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,1838,330.84,18.0,2023,2023-03
+ORD654,2023-03-29 00:00:00,Alice Smith,North,Consumer,Pens,Office Supplies,626,37.56,6.0,2023,2023-03
+ORD1169,2023-03-30 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,241,26.51,11.0,2023,2023-03
+ORD69,2023-03-31 00:00:00,George Harris,East,Consumer,Monitor,Technology,1712,154.08,9.0,2023,2023-03
+ORD155,2023-03-31 00:00:00,Ian Clark,North,Consumer,Standing Desk,Furniture,758,166.76,22.0,2023,2023-03
+ORD607,2023-03-31 00:00:00,Laura Hall,East,Corporate,Tablet,Technology,1653,413.25,25.0,2023,2023-03
+ORD623,2023-04-04 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,780,249.6,32.0,2023,2023-04
+ORD380,2023-04-05 00:00:00,Mike Allen,West,Consumer,Printer Paper,Office Supplies,209,52.25,25.0,2023,2023-04
+ORD398,2023-04-05 00:00:00,Bob Jones,South,Corporate,Binders,Office Supplies,239,54.97,23.0,2023,2023-04
+ORD174,2023-04-07 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,636,190.8,30.0,2023,2023-04
+ORD370,2023-04-08 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,1108,210.52,19.0,2023,2023-04
+ORD924,2023-04-08 00:00:00,Evan Davis,North,Corporate,Laptop,Technology,1586,301.34,19.0,2023,2023-04
+ORD597,2023-04-09 00:00:00,Nina Scott,North,Home Office,Laptop,Technology,214,14.98,7.0,2023,2023-04
+ORD21,2023-04-10 00:00:00,Nina Scott,North,Home Office,Printer Paper,Office Supplies,1826,438.24,24.0,2023,2023-04
+ORD820,2023-04-10 00:00:00,Kevin White,South,Consumer,Monitor,Technology,230,39.1,17.0,2023,2023-04
+ORD895,2023-04-12 00:00:00,Evan Davis,North,Corporate,Binders,Office Supplies,1182,319.14,27.0,2023,2023-04
+ORD918,2023-04-12 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,639,51.12,8.0,2023,2023-04
+ORD1183,2023-04-13 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,209,52.25,25.0,2023,2023-04
+ORD540,2023-04-16 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,750,232.5,31.0,2023,2023-04
+ORD613,2023-04-16 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,974,185.06,19.0,2023,2023-04
+ORD825,2023-04-18 00:00:00,Diana Prince,West,Consumer,Printer Paper,Office Supplies,1628,488.4,30.0,2023,2023-04
+ORD273,2023-04-19 00:00:00,Fiona Gallagher,South,Home Office,Smartphone,Technology,1237,408.21,33.0,2023,2023-04
+ORD719,2023-04-19 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,1855,222.6,12.0,2023,2023-04
+ORD1172,2023-04-19 00:00:00,Charlie Brown,East,Home Office,Printer Paper,Office Supplies,1588,158.8,10.0,2023,2023-04
+ORD388,2023-04-20 00:00:00,Nina Scott,North,Home Office,Printer Paper,Office Supplies,575,178.25,31.0,2023,2023-04
+ORD389,2023-04-20 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,1347,363.69,27.0,2023,2023-04
+ORD698,2023-04-20 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,761,213.08,28.0,2023,2023-04
+ORD437,2023-04-23 00:00:00,Charlie Brown,East,Home Office,Sofa,Furniture,1991,517.66,26.0,2023,2023-04
+ORD245,2023-04-24 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,1878,619.74,33.0,2023,2023-04
+ORD186,2023-04-26 00:00:00,Oscar King,East,Corporate,Tablet,Technology,1407,365.82,26.0,2023,2023-04
+ORD991,2023-04-26 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,198,15.84,8.0,2023,2023-04
+ORD661,2023-04-27 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,1993,119.58,6.0,2023,2023-04
+ORD920,2023-04-27 00:00:00,Mike Allen,West,Consumer,Laptop,Technology,395,98.75,25.0,2023,2023-04
+ORD1125,2023-04-27 00:00:00,Fiona Gallagher,South,Home Office,Pens,Office Supplies,376,109.04,29.0,2023,2023-04
+ORD12,2023-04-28 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,404,36.36,9.0,2023,2023-04
+ORD351,2023-04-28 00:00:00,Diana Prince,West,Consumer,Pens,Office Supplies,607,200.31,33.0,2023,2023-04
+ORD120,2023-04-29 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,1236,346.08,28.0,2023,2023-04
+ORD898,2023-04-29 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,352,80.96,23.0,2023,2023-04
+ORD955,2023-04-30 00:00:00,Nina Scott,North,Home Office,Binders,Office Supplies,89,20.47,23.0,2023,2023-04
+ORD207,2023-05-01 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,63,8.82,14.0,2023,2023-05
+ORD1032,2023-05-01 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,1985,138.95,7.0,2023,2023-05
+ORD291,2023-05-03 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,1226,232.94,19.0,2023,2023-05
+ORD529,2023-05-04 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,1894,340.92,18.0,2023,2023-05
+ORD916,2023-05-06 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,1279,306.96,24.0,2023,2023-05
+ORD1045,2023-05-06 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,86,12.9,15.0,2023,2023-05
+ORD933,2023-05-07 00:00:00,Bob Jones,South,Corporate,Smartphone,Technology,1490,253.3,17.0,2023,2023-05
+ORD325,2023-05-08 00:00:00,Oscar King,East,Corporate,Smartphone,Technology,177,21.24,12.0,2023,2023-05
+ORD1064,2023-05-09 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,1720,154.8,9.0,2023,2023-05
+ORD249,2023-05-10 00:00:00,Alice Smith,North,Consumer,Standing Desk,Furniture,1748,122.36,7.0,2023,2023-05
+ORD1165,2023-05-11 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,1829,292.64,16.0,2023,2023-05
+ORD856,2023-05-13 00:00:00,Oscar King,East,Corporate,Pens,Office Supplies,98,21.56,22.0,2023,2023-05
+ORD581,2023-05-14 00:00:00,Julia Adams,West,Home Office,Pens,Office Supplies,700,98.0,14.0,2023,2023-05
+ORD624,2023-05-15 00:00:00,Diana Prince,West,Consumer,Laptop,Technology,167,26.72,16.0,2023,2023-05
+ORD649,2023-05-15 00:00:00,Charlie Brown,East,Home Office,Tablet,Technology,320,51.2,16.0,2023,2023-05
+ORD70,2023-05-21 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,727,210.83,29.0,2023,2023-05
+ORD268,2023-05-21 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1949,214.39,11.0,2023,2023-05
+ORD270,2023-05-21 00:00:00,Ian Clark,North,Consumer,Tablet,Technology,1370,438.4,32.0,2023,2023-05
+ORD874,2023-05-21 00:00:00,Bob Jones,South,Corporate,Pens,Office Supplies,1461,233.76,16.0,2023,2023-05
+ORD25,2023-05-22 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,1458,189.54,13.0,2023,2023-05
+ORD319,2023-05-22 00:00:00,Evan Davis,North,Corporate,Office Chair,Furniture,1247,112.23,9.0,2023,2023-05
+ORD1015,2023-05-22 00:00:00,Ian Clark,North,Consumer,Binders,Office Supplies,1779,195.69,11.0,2023,2023-05
+ORD1016,2023-05-22 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,185,24.05,13.0,2023,2023-05
+ORD1084,2023-05-22 00:00:00,Diana Prince,West,Consumer,Sofa,Furniture,1746,122.22,7.0,2023,2023-05
+ORD732,2023-05-23 00:00:00,George Harris,East,Consumer,Binders,Office Supplies,703,210.9,30.0,2023,2023-05
+ORD57,2023-05-24 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,1006,311.86,31.0,2023,2023-05
+ORD272,2023-05-25 00:00:00,Fiona Gallagher,South,Home Office,Pens,Office Supplies,1540,354.2,23.0,2023,2023-05
+ORD866,2023-05-26 00:00:00,Diana Prince,West,Consumer,Printer Paper,Office Supplies,978,205.38,21.0,2023,2023-05
+ORD7,2023-05-31 00:00:00,Nina Scott,North,Home Office,Pens,Office Supplies,251,55.22,22.0,2023,2023-05
+ORD159,2023-06-01 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,330,46.2,14.0,2023,2023-06
+ORD504,2023-06-02 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,273,73.71,27.0,2023,2023-06
+ORD911,2023-06-03 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,667,86.71,13.0,2023,2023-06
+ORD276,2023-06-05 00:00:00,Hannah Martin,West,Corporate,Monitor,Technology,629,163.54,26.0,2023,2023-06
+ORD408,2023-06-06 00:00:00,Diana Prince,West,Consumer,Sofa,Furniture,1415,311.3,22.0,2023,2023-06
+ORD909,2023-06-07 00:00:00,Nina Scott,North,Home Office,Smartphone,Technology,1015,111.65,11.0,2023,2023-06
+ORD681,2023-06-08 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,1211,399.63,33.0,2023,2023-06
+ORD183,2023-06-09 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,810,186.3,23.0,2023,2023-06
+ORD505,2023-06-09 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,1031,51.55,5.0,2023,2023-06
+ORD47,2023-06-12 00:00:00,Hannah Martin,West,Corporate,Printer Paper,Office Supplies,291,64.02,22.0,2023,2023-06
+ORD261,2023-06-13 00:00:00,Julia Adams,West,Home Office,Binders,Office Supplies,703,154.66,22.0,2023,2023-06
+ORD297,2023-06-13 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,355,53.25,15.0,2023,2023-06
+ORD101,2023-06-15 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,1902,323.34,17.0,2023,2023-06
+ORD197,2023-06-16 00:00:00,Alice Smith,North,Consumer,Monitor,Technology,1172,93.76,8.0,2023,2023-06
+ORD1047,2023-06-16 00:00:00,Laura Hall,East,Corporate,Standing Desk,Furniture,1317,329.25,25.0,2023,2023-06
+ORD362,2023-06-18 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,1536,430.08,28.0,2023,2023-06
+ORD260,2023-06-19 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,1802,180.2,10.0,2023,2023-06
+ORD460,2023-06-20 00:00:00,Diana Prince,West,Consumer,Laptop,Technology,1079,215.8,20.0,2023,2023-06
+ORD1021,2023-06-21 00:00:00,Diana Prince,West,Consumer,Tablet,Technology,996,109.56,11.0,2023,2023-06
+ORD761,2023-06-25 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,1656,165.6,10.0,2023,2023-06
+ORD584,2023-06-26 00:00:00,Diana Prince,West,Consumer,Sofa,Furniture,549,76.86,14.0,2023,2023-06
+ORD766,2023-06-27 00:00:00,Laura Hall,East,Corporate,Printer Paper,Office Supplies,786,165.06,21.0,2023,2023-06
+ORD1004,2023-06-27 00:00:00,Charlie Brown,East,Home Office,Printer Paper,Office Supplies,1354,94.78,7.0,2023,2023-06
+ORD169,2023-06-28 00:00:00,Evan Davis,North,Corporate,Office Chair,Furniture,1871,580.01,31.0,2023,2023-06
+ORD275,2023-07-01 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1053,94.77,9.0,2023,2023-07
+ORD880,2023-07-01 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,786,196.5,25.0,2023,2023-07
+ORD1009,2023-07-02 00:00:00,Oscar King,East,Corporate,Laptop,Technology,890,115.7,13.0,2023,2023-07
+ORD997,2023-07-03 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,1341,227.97,17.0,2023,2023-07
+ORD671,2023-07-07 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,156,10.92,7.0,2023,2023-07
+ORD998,2023-07-07 00:00:00,Evan Davis,North,Corporate,Laptop,Technology,199,11.94,6.0,2023,2023-07
+ORD307,2023-07-11 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,856,239.68,28.0,2023,2023-07
+ORD469,2023-07-12 00:00:00,Oscar King,East,Corporate,Pens,Office Supplies,1326,225.42,17.0,2023,2023-07
+ORD203,2023-07-13 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,1028,298.12,29.0,2023,2023-07
+ORD811,2023-07-13 00:00:00,Mike Allen,West,Consumer,Office Chair,Furniture,207,14.49,7.0,2023,2023-07
+ORD491,2023-07-14 00:00:00,Laura Hall,East,Corporate,Standing Desk,Furniture,1248,399.36,32.0,2023,2023-07
+ORD850,2023-07-14 00:00:00,Laura Hall,East,Corporate,Binders,Office Supplies,490,147.0,30.0,2023,2023-07
+ORD1113,2023-07-14 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,1098,131.76,12.0,2023,2023-07
+ORD53,2023-07-15 00:00:00,Hannah Martin,West,Corporate,Binders,Office Supplies,474,90.06,19.0,2023,2023-07
+ORD619,2023-07-15 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,95,13.3,14.0,2023,2023-07
+ORD1198,2023-07-16 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,1796,538.8,30.0,2023,2023-07
+ORD816,2023-07-17 00:00:00,Mike Allen,West,Consumer,Pens,Office Supplies,486,43.74,9.0,2023,2023-07
+ORD1077,2023-07-17 00:00:00,Julia Adams,West,Home Office,Printer Paper,Office Supplies,866,77.94,9.0,2023,2023-07
+ORD132,2023-07-19 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,1502,75.1,5.0,2023,2023-07
+ORD134,2023-07-22 00:00:00,Fiona Gallagher,South,Home Office,Monitor,Technology,723,159.06,22.0,2023,2023-07
+ORD131,2023-07-23 00:00:00,Hannah Martin,West,Corporate,Pens,Office Supplies,50,16.5,33.0,2023,2023-07
+ORD345,2023-07-24 00:00:00,Nina Scott,North,Home Office,Sofa,Furniture,1897,512.19,27.0,2023,2023-07
+ORD1080,2023-07-26 00:00:00,Mike Allen,West,Consumer,Monitor,Technology,1150,264.5,23.0,2023,2023-07
+ORD647,2023-07-27 00:00:00,Julia Adams,West,Home Office,Smartphone,Technology,1138,193.46,17.0,2023,2023-07
+ORD83,2023-07-28 00:00:00,Evan Davis,North,Corporate,Binders,Office Supplies,1870,561.0,30.0,2023,2023-07
+ORD482,2023-07-30 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,1977,158.16,8.0,2023,2023-07
+ORD950,2023-07-30 00:00:00,Julia Adams,West,Home Office,Tablet,Technology,1527,519.18,34.0,2023,2023-07
+ORD650,2023-08-01 00:00:00,Ian Clark,North,Consumer,Printer Paper,Office Supplies,134,6.7,5.0,2023,2023-08
+ORD854,2023-08-03 00:00:00,Kevin White,South,Consumer,Laptop,Technology,824,181.28,22.0,2023,2023-08
+ORD1078,2023-08-03 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,359,114.88,32.0,2023,2023-08
+ORD170,2023-08-05 00:00:00,Kevin White,South,Consumer,Tablet,Technology,235,28.2,12.0,2023,2023-08
+ORD659,2023-08-05 00:00:00,Hannah Martin,West,Corporate,Sofa,Furniture,924,286.44,31.0,2023,2023-08
+ORD694,2023-08-06 00:00:00,Ian Clark,North,Consumer,Smartphone,Technology,677,81.24,12.0,2023,2023-08
+ORD110,2023-08-07 00:00:00,Laura Hall,East,Corporate,Printer Paper,Office Supplies,1353,175.89,13.0,2023,2023-08
+ORD945,2023-08-08 00:00:00,Ian Clark,North,Consumer,Sofa,Furniture,1963,451.49,23.0,2023,2023-08
+ORD91,2023-08-11 00:00:00,Hannah Martin,West,Corporate,Printer Paper,Office Supplies,565,175.15,31.0,2023,2023-08
+ORD953,2023-08-13 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,1339,401.7,30.0,2023,2023-08
+ORD1031,2023-08-15 00:00:00,Fiona Gallagher,South,Home Office,Sofa,Furniture,733,109.95,15.0,2023,2023-08
+ORD716,2023-08-16 00:00:00,George Harris,East,Consumer,Tablet,Technology,1380,317.4,23.0,2023,2023-08
+ORD561,2023-08-18 00:00:00,Ian Clark,North,Consumer,Sofa,Furniture,1456,174.72,12.0,2023,2023-08
+ORD87,2023-08-19 00:00:00,Oscar King,East,Corporate,Printer Paper,Office Supplies,1115,178.4,16.0,2023,2023-08
+ORD347,2023-08-19 00:00:00,George Harris,East,Consumer,Tablet,Technology,675,94.5,14.0,2023,2023-08
+ORD94,2023-08-23 00:00:00,Nina Scott,North,Home Office,Laptop,Technology,1140,205.2,18.0,2023,2023-08
+ORD156,2023-08-26 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,1832,476.32,26.0,2023,2023-08
+ORD970,2023-08-26 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,1047,188.46,18.0,2023,2023-08
+ORD703,2023-08-27 00:00:00,George Harris,East,Consumer,Standing Desk,Furniture,941,65.87,7.0,2023,2023-08
+ORD80,2023-08-28 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,700,70.0,10.0,2023,2023-08
+ORD1121,2023-08-29 00:00:00,Charlie Brown,East,Home Office,Pens,Office Supplies,118,15.34,13.0,2023,2023-08
+ORD557,2023-08-30 00:00:00,Ian Clark,North,Consumer,Standing Desk,Furniture,1904,628.32,33.0,2023,2023-08
+ORD611,2023-09-01 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,1343,349.18,26.0,2023,2023-09
+ORD56,2023-09-02 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,481,153.92,32.0,2023,2023-09
+ORD254,2023-09-06 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,1502,465.62,31.0,2023,2023-09
+ORD859,2023-09-06 00:00:00,Ian Clark,North,Consumer,Office Chair,Furniture,106,19.08,18.0,2023,2023-09
+ORD963,2023-09-06 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,1835,440.4,24.0,2023,2023-09
+ORD423,2023-09-07 00:00:00,Evan Davis,North,Corporate,Smartphone,Technology,1313,315.12,24.0,2023,2023-09
+ORD446,2023-09-07 00:00:00,Oscar King,East,Corporate,Printer Paper,Office Supplies,1125,225.0,20.0,2023,2023-09
+ORD988,2023-09-08 00:00:00,Mike Allen,West,Consumer,Standing Desk,Furniture,1277,255.4,20.0,2023,2023-09
+ORD10,2023-09-09 00:00:00,Evan Davis,North,Corporate,Monitor,Technology,1799,395.78,22.0,2023,2023-09
+ORD537,2023-09-10 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1430,228.8,16.0,2023,2023-09
+ORD533,2023-09-11 00:00:00,Alice Smith,North,Consumer,Binders,Office Supplies,437,96.14,22.0,2023,2023-09
+ORD1103,2023-09-13 00:00:00,Fiona Gallagher,South,Home Office,Tablet,Technology,1159,394.06,34.0,2023,2023-09
+ORD124,2023-09-17 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,541,124.43,23.0,2023,2023-09
+ORD506,2023-09-17 00:00:00,Evan Davis,North,Corporate,Printer Paper,Office Supplies,1644,542.52,33.0,2023,2023-09
+ORD657,2023-09-20 00:00:00,Kevin White,South,Consumer,Laptop,Technology,664,159.36,24.0,2023,2023-09
+ORD862,2023-09-20 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,425,89.25,21.0,2023,2023-09
+ORD1188,2023-09-20 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,260,57.2,22.0,2023,2023-09
+ORD845,2023-09-21 00:00:00,George Harris,East,Consumer,Smartphone,Technology,190,36.1,19.0,2023,2023-09
+ORD757,2023-09-22 00:00:00,Fiona Gallagher,South,Home Office,Office Chair,Furniture,800,64.0,8.0,2023,2023-09
+ORD327,2023-09-23 00:00:00,Fiona Gallagher,South,Home Office,Office Chair,Furniture,1390,444.8,32.0,2023,2023-09
+ORD744,2023-09-23 00:00:00,Evan Davis,North,Corporate,Sofa,Furniture,192,34.56,18.0,2023,2023-09
+ORD886,2023-09-24 00:00:00,Oscar King,East,Corporate,Pens,Office Supplies,949,47.45,5.0,2023,2023-09
+ORD262,2023-09-25 00:00:00,Diana Prince,West,Consumer,Smartphone,Technology,1402,84.12,6.0,2023,2023-09
+ORD1108,2023-09-26 00:00:00,Diana Prince,West,Consumer,Monitor,Technology,947,255.69,27.0,2023,2023-09
+ORD795,2023-09-27 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,529,126.96,24.0,2023,2023-09
+ORD221,2023-09-28 00:00:00,Bob Jones,South,Corporate,Standing Desk,Furniture,741,148.2,20.0,2023,2023-09
+ORD407,2023-09-28 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,596,131.12,22.0,2023,2023-09
+ORD600,2023-09-29 00:00:00,George Harris,East,Consumer,Laptop,Technology,408,110.16,27.0,2023,2023-09
+ORD15,2023-10-02 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,981,98.1,10.0,2023,2023-10
+ORD58,2023-10-05 00:00:00,Fiona Gallagher,South,Home Office,Standing Desk,Furniture,107,23.54,22.0,2023,2023-10
+ORD405,2023-10-05 00:00:00,Bob Jones,South,Corporate,Laptop,Technology,1843,331.74,18.0,2023,2023-10
+ORD266,2023-10-08 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,53,3.71,7.0,2023,2023-10
+ORD569,2023-10-08 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1671,384.33,23.0,2023,2023-10
+ORD416,2023-10-09 00:00:00,Fiona Gallagher,South,Home Office,Office Chair,Furniture,1992,577.68,29.0,2023,2023-10
+ORD280,2023-10-11 00:00:00,Evan Davis,North,Corporate,Pens,Office Supplies,689,62.01,9.0,2023,2023-10
+ORD788,2023-10-14 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,1287,424.71,33.0,2023,2023-10
+ORD1123,2023-10-15 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,1810,380.1,21.0,2023,2023-10
+ORD787,2023-10-16 00:00:00,George Harris,East,Consumer,Sofa,Furniture,1478,221.7,15.0,2023,2023-10
+ORD602,2023-10-19 00:00:00,Laura Hall,East,Corporate,Binders,Office Supplies,1620,210.6,13.0,2023,2023-10
+ORD728,2023-10-20 00:00:00,Diana Prince,West,Consumer,Printer Paper,Office Supplies,1037,269.62,26.0,2023,2023-10
+ORD655,2023-10-23 00:00:00,Diana Prince,West,Consumer,Standing Desk,Furniture,377,45.24,12.0,2023,2023-10
+ORD942,2023-10-23 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,1732,398.36,23.0,2023,2023-10
+ORD23,2023-10-25 00:00:00,Oscar King,East,Corporate,Standing Desk,Furniture,455,131.95,29.0,2023,2023-10
+ORD244,2023-10-25 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,923,258.44,28.0,2023,2023-10
+ORD791,2023-10-26 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,314,78.5,25.0,2023,2023-10
+ORD672,2023-10-28 00:00:00,Charlie Brown,East,Home Office,Printer Paper,Office Supplies,1704,391.92,23.0,2023,2023-10
+ORD1114,2023-10-30 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1446,86.76,6.0,2023,2023-10
+ORD1139,2023-10-31 00:00:00,Bob Jones,South,Corporate,Monitor,Technology,928,167.04,18.0,2023,2023-10
+ORD360,2023-11-01 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,1228,208.76,17.0,2023,2023-11
+ORD944,2023-11-01 00:00:00,Fiona Gallagher,South,Home Office,Binders,Office Supplies,1810,162.9,9.0,2023,2023-11
+ORD187,2023-11-02 00:00:00,Charlie Brown,East,Home Office,Office Chair,Furniture,942,75.36,8.0,2023,2023-11
+ORD960,2023-11-03 00:00:00,Kevin White,South,Consumer,Sofa,Furniture,737,228.47,31.0,2023,2023-11
+ORD754,2023-11-06 00:00:00,George Harris,East,Consumer,Pens,Office Supplies,1379,317.17,23.0,2023,2023-11
+ORD764,2023-11-06 00:00:00,Bob Jones,South,Corporate,Tablet,Technology,1795,125.65,7.0,2023,2023-11
+ORD1182,2023-11-06 00:00:00,Laura Hall,East,Corporate,Pens,Office Supplies,53,6.89,13.0,2023,2023-11
+ORD546,2023-11-07 00:00:00,Laura Hall,East,Corporate,Binders,Office Supplies,613,147.12,24.0,2023,2023-11
+ORD494,2023-11-08 00:00:00,Oscar King,East,Corporate,Tablet,Technology,594,142.56,24.0,2023,2023-11
+ORD111,2023-11-09 00:00:00,Hannah Martin,West,Corporate,Monitor,Technology,833,149.94,18.0,2023,2023-11
+ORD474,2023-11-09 00:00:00,Laura Hall,East,Corporate,Office Chair,Furniture,293,96.69,33.0,2023,2023-11
+ORD1109,2023-11-09 00:00:00,Kevin White,South,Consumer,Printer Paper,Office Supplies,1218,133.98,11.0,2023,2023-11
+ORD432,2023-11-10 00:00:00,Bob Jones,South,Corporate,Office Chair,Furniture,1516,515.44,34.0,2023,2023-11
+ORD34,2023-11-11 00:00:00,Laura Hall,East,Corporate,Binders,Office Supplies,152,22.8,15.0,2023,2023-11
+ORD74,2023-11-11 00:00:00,Fiona Gallagher,South,Home Office,Laptop,Technology,135,9.45,7.0,2023,2023-11
+ORD1174,2023-11-11 00:00:00,Nina Scott,North,Home Office,Monitor,Technology,207,62.1,30.0,2023,2023-11
+ORD293,2023-11-13 00:00:00,Hannah Martin,West,Corporate,Laptop,Technology,282,53.58,19.0,2023,2023-11
+ORD782,2023-11-14 00:00:00,Kevin White,South,Consumer,Standing Desk,Furniture,880,79.2,9.0,2023,2023-11
+ORD566,2023-11-17 00:00:00,Mike Allen,West,Consumer,Binders,Office Supplies,1406,407.74,29.0,2023,2023-11
+ORD882,2023-11-17 00:00:00,Nina Scott,North,Home Office,Pens,Office Supplies,260,31.2,12.0,2023,2023-11
+ORD41,2023-11-18 00:00:00,Kevin White,South,Consumer,Smartphone,Technology,704,91.52,13.0,2023,2023-11
+ORD948,2023-11-18 00:00:00,Bob Jones,South,Corporate,Printer Paper,Office Supplies,68,21.08,31.0,2023,2023-11
+ORD1061,2023-11-19 00:00:00,Oscar King,East,Corporate,Binders,Office Supplies,472,155.76,33.0,2023,2023-11
+ORD147,2023-11-21 00:00:00,Julia Adams,West,Home Office,Laptop,Technology,1234,394.88,32.0,2023,2023-11
+ORD348,2023-11-21 00:00:00,Oscar King,East,Corporate,Office Chair,Furniture,890,44.5,5.0,2023,2023-11
+ORD713,2023-11-21 00:00:00,Ian Clark,North,Consumer,Pens,Office Supplies,624,137.28,22.0,2023,2023-11
+ORD1053,2023-11-21 00:00:00,Ian Clark,North,Consumer,Standing Desk,Furniture,1696,559.68,33.0,2023,2023-11
+ORD127,2023-11-23 00:00:00,Bob Jones,South,Corporate,Sofa,Furniture,1230,356.7,29.0,2023,2023-11
+ORD231,2023-11-23 00:00:00,Laura Hall,East,Corporate,Sofa,Furniture,1095,98.55,9.0,2023,2023-11
+ORD457,2023-11-24 00:00:00,Alice Smith,North,Consumer,Office Chair,Furniture,364,40.04,11.0,2023,2023-11
+ORD1095,2023-11-24 00:00:00,Hannah Martin,West,Corporate,Standing Desk,Furniture,1545,401.7,26.0,2023,2023-11
+ORD1159,2023-11-26 00:00:00,George Harris,East,Consumer,Office Chair,Furniture,1556,171.16,11.0,2023,2023-11
+ORD160,2023-11-27 00:00:00,Mike Allen,West,Consumer,Monitor,Technology,1219,304.75,25.0,2023,2023-11
+ORD656,2023-11-27 00:00:00,Evan Davis,North,Corporate,Pens,Office Supplies,1924,404.04,21.0,2023,2023-11
+ORD956,2023-11-27 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,1036,269.36,26.0,2023,2023-11
+ORD687,2023-11-29 00:00:00,Kevin White,South,Consumer,Office Chair,Furniture,1587,476.1,30.0,2023,2023-11
+ORD932,2023-11-29 00:00:00,Diana Prince,West,Consumer,Binders,Office Supplies,385,38.5,10.0,2023,2023-11
+ORD264,2023-12-01 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1453,247.01,17.0,2023,2023-12
+ORD779,2023-12-01 00:00:00,Kevin White,South,Consumer,Pens,Office Supplies,1766,547.46,31.0,2023,2023-12
+ORD669,2023-12-04 00:00:00,Charlie Brown,East,Home Office,Binders,Office Supplies,340,27.2,8.0,2023,2023-12
+ORD1168,2023-12-04 00:00:00,Laura Hall,East,Corporate,Laptop,Technology,1649,131.92,8.0,2023,2023-12
+ORD425,2023-12-06 00:00:00,Mike Allen,West,Consumer,Tablet,Technology,668,53.44,8.0,2023,2023-12
+ORD550,2023-12-11 00:00:00,Alice Smith,North,Consumer,Smartphone,Technology,489,73.35,15.0,2023,2023-12
+ORD592,2023-12-13 00:00:00,Nina Scott,North,Home Office,Laptop,Technology,828,256.68,31.0,2023,2023-12
+ORD629,2023-12-14 00:00:00,Alice Smith,North,Consumer,Printer Paper,Office Supplies,932,149.12,16.0,2023,2023-12
+ORD736,2023-12-16 00:00:00,Hannah Martin,West,Corporate,Office Chair,Furniture,934,317.56,34.0,2023,2023-12
+ORD906,2023-12-17 00:00:00,George Harris,East,Consumer,Monitor,Technology,134,10.72,8.0,2023,2023-12
+ORD430,2023-12-19 00:00:00,Nina Scott,North,Home Office,Tablet,Technology,161,12.88,8.0,2023,2023-12
+ORD443,2023-12-19 00:00:00,Charlie Brown,East,Home Office,Standing Desk,Furniture,1294,116.46,9.0,2023,2023-12
+ORD803,2023-12-19 00:00:00,Mike Allen,West,Consumer,Sofa,Furniture,703,154.66,22.0,2023,2023-12
+ORD985,2023-12-20 00:00:00,Evan Davis,North,Corporate,Tablet,Technology,288,37.44,13.0,2023,2023-12
+ORD128,2023-12-21 00:00:00,Julia Adams,West,Home Office,Standing Desk,Furniture,1168,93.44,8.0,2023,2023-12
+ORD653,2023-12-26 00:00:00,Hannah Martin,West,Corporate,Printer Paper,Office Supplies,1128,112.8,10.0,2023,2023-12
+ORD201,2023-12-27 00:00:00,Hannah Martin,West,Corporate,Tablet,Technology,1043,323.33,31.0,2023,2023-12
+ORD44,2023-12-29 00:00:00,Fiona Gallagher,South,Home Office,Printer Paper,Office Supplies,164,22.96,14.0,2023,2023-12
+ORD888,2023-12-30 00:00:00,Laura Hall,East,Corporate,Smartphone,Technology,1387,291.27,21.0,2023,2023-12

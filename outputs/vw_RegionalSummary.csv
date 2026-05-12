@@ -1,0 +1,5 @@
+Region,TotalCustomers,TotalOrders,TotalRevenue,TotalProfit,AvgOrderValue,ProfitMarginPct,RevenueRank
+East,4,314,324013.0,61315.02,1031.89,18.92,1
+North,4,321,316359.0,58521.82,985.54,18.5,2
+West,4,308,307893.0,58998.93,999.65,19.16,3
+South,3,257,251978.0,50142.91,980.46,19.9,4

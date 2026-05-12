@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Category,TotalOrders,TotalRevenue,TotalProfit,ProfitMarginPct,RevenueContributionPct,SalesRank
+P2,Smartphone,Technology,141,143381.0,25316.81,17.66,0.0,1
+P4,Standing Desk,Furniture,132,140337.0,26977.19,19.22,0.0,2
+P1,Laptop,Technology,122,120126.0,23731.71,19.76,0.0,3
+P9,Pens,Office Supplies,118,119660.0,24761.61,20.69,0.0,4
+P3,Office Chair,Furniture,117,118725.0,22079.41,18.6,0.0,5
+P8,Sofa,Furniture,117,118669.0,22899.98,19.3,0.0,6
+P10,Monitor,Technology,115,111861.0,21341.03,19.08,0.0,7
+P6,Binders,Office Supplies,119,111722.0,20063.85,17.96,0.0,8
+P7,Tablet,Technology,116,109261.0,21242.68,19.44,0.0,9
+P5,Printer Paper,Office Supplies,103,106501.0,20564.41,19.31,0.0,10
